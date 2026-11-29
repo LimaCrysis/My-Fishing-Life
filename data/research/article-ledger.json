@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 54,
+  "unique_confirmed_articles_in_this_ledger": 59,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -500,6 +500,51 @@
       "checked_on": "2026-11-28",
       "status": "read",
       "note": "シロギス、過去の投げ釣り記事紹介、2026年遊泳期間7/25〜8/16"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10695.html",
+      "title": "千葉県公式観光・大六海水浴場",
+      "source_type": "official",
+      "place_id": "kyonan-dairoku-beach",
+      "checked_on": "2026-11-29",
+      "status": "read",
+      "note": "駐車15台、遠浅、住所大六103、期間外遊泳自粛"
+    },
+    {
+      "url": "https://www.walkerplus.com/spot/ar0312s14808/data.html",
+      "title": "Walkerplus・大六海水浴場",
+      "source_type": "private",
+      "place_id": "kyonan-dairoku-beach",
+      "checked_on": "2026-11-29",
+      "status": "read",
+      "note": "2026年7/25〜8/16、無料10台"
+    },
+    {
+      "url": "https://www.kujukuri.org/beach/kyonan/dairoku.html",
+      "title": "九十九里ライフセービングクラブ・大六海水浴場",
+      "source_type": "npo",
+      "place_id": "kyonan-dairoku-beach",
+      "checked_on": "2026-11-29",
+      "status": "read",
+      "note": "2010年度資料、無料30台、公衆トイレ、島への上陸禁止報告（現況未確認）"
+    },
+    {
+      "url": "https://www.jpcmap.com/fishing/map/chiba/nanbou/dairoku-port",
+      "title": "JPCMAP・大六港",
+      "source_type": "private",
+      "place_id": "kyonan-dairoku-port",
+      "checked_on": "2026-11-29",
+      "status": "read",
+      "note": "駐車場閉鎖、トイレなし、一部立入・釣り禁止報告、魚種紹介"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1029",
+      "title": "釣りポータル・大六港",
+      "source_type": "private",
+      "place_id": "kyonan-dairoku-port",
+      "checked_on": "2026-11-29",
+      "status": "read",
+      "note": "2025年11月更新の紹介サイトに基づく駐車スペース立入禁止報告"
     }
   ]
 }
