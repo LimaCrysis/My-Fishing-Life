@@ -1290,6 +1290,105 @@
       ],
       "notes": "道の駅の釣行目的・長時間利用条件未確認。公式観光住所吉浜517と県施設一覧大六1091地先の差異あり。起点サイト個別記事未確認。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "kyonan-dairoku-beach",
+      "name": "大六海岸（大六海水浴場）",
+      "region": "千葉県安房郡鋸南町大六",
+      "status": "hold",
+      "verified_on": "2026-11-29",
+      "review_state": "coastal_management_and_parking_access_unverified",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "県公式15台、2026民間10台、2010 NPO30台",
+        "parking_price": "民間無料、公式未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "2010 NPO資料あり、現況未確認",
+        "fence": null,
+        "safety": "遠浅砂浜、遊泳者との分離",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [],
+        "haze_suitability": "マハゼ実績未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "url": "https://maruchiba.jp/spot/detail_10695.html",
+          "title": "千葉県公式観光・大六海水浴場",
+          "type": "official",
+          "note": "駐車15台、遠浅、住所大六103、期間外遊泳自粛",
+          "checked_on": "2026-11-29"
+        },
+        {
+          "url": "https://www.walkerplus.com/spot/ar0312s14808/data.html",
+          "title": "Walkerplus・大六海水浴場",
+          "type": "private",
+          "note": "2026年7/25〜8/16、無料10台",
+          "checked_on": "2026-11-29"
+        },
+        {
+          "url": "https://www.kujukuri.org/beach/kyonan/dairoku.html",
+          "title": "九十九里ライフセービングクラブ・大六海水浴場",
+          "type": "npo",
+          "note": "2010年度資料、無料30台、公衆トイレ、島への上陸禁止報告（現況未確認）",
+          "checked_on": "2026-11-29"
+        }
+      ],
+      "notes": "駐車台数不一致、通年利用と管理区分未確認。町公式旧URL404。島上陸禁止は古い資料で現況未確認。",
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "kyonan-dairoku-port",
+      "name": "大六港",
+      "region": "千葉県安房郡鋸南町大六",
+      "status": "excluded",
+      "verified_on": "2026-11-29",
+      "review_state": "parking_closed_and_access_unverified",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "閉鎖との民間報告、合法代替未確認",
+        "parking_price": null,
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "なしとの民間報告",
+        "fence": null,
+        "safety": "堤防・テトラ帯の紹介、一般開放範囲不明",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "シロギス",
+          "メゴチ",
+          "アジ",
+          "メバル",
+          "カサゴ",
+          "クロダイ",
+          "アオリイカ"
+        ],
+        "haze_suitability": "マハゼ実績未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "url": "https://www.jpcmap.com/fishing/map/chiba/nanbou/dairoku-port",
+          "title": "JPCMAP・大六港",
+          "type": "private",
+          "note": "駐車場閉鎖、トイレなし、一部立入・釣り禁止報告、魚種紹介",
+          "checked_on": "2026-11-29"
+        },
+        {
+          "url": "https://www.turi-portal.com/teibo/1029",
+          "title": "釣りポータル・大六港",
+          "type": "private",
+          "note": "2025年11月更新の紹介サイトに基づく駐車スペース立入禁止報告",
+          "checked_on": "2026-11-29"
+        }
+      ],
+      "notes": "駐車閉鎖・一部立入禁止は民間報告。公式全面禁止とは断定しない。MFL採用除外。",
+      "integrated_into_mfl": false
     }
   ]
 }
