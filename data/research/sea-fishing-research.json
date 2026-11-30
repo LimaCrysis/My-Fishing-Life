@@ -1389,6 +1389,78 @@
       ],
       "notes": "駐車閉鎖・一部立入禁止は民間報告。公式全面禁止とは断定しない。MFL採用除外。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "kyonan-iwaibukuro-port",
+      "name": "岩井袋漁港（公園下地磯を含む周辺規制）",
+      "region": "千葉県安房郡鋸南町岩井袋",
+      "status": "excluded",
+      "review_state": "parking_and_access_unverified_with_prohibition_reports",
+      "verified_on": "2026-11-30",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "専用駐車場なしとの複数民間報告、路駐禁止報告、合法代替未確認",
+        "parking_hours": null,
+        "parking_price": null,
+        "toilets": "なしとの民間報告",
+        "fence": null,
+        "safety": "岸壁・地磯、外灯不足報告",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "シロギス",
+          "アジ",
+          "メバル",
+          "クロダイ",
+          "メジナ",
+          "アオリイカ"
+        ],
+        "haze_suitability": "マハゼ実績未確認",
+        "field_video": null,
+        "construction_restrictions": null,
+        "access_restrictions": "公園下地磯・東防波堤の立入禁止報告、公式区域未確認",
+        "squid_restrictions": "4/1–10/31と9/1–12/31の民間情報が矛盾。現行期間未確定"
+      },
+      "sources": [
+        {
+          "name": "JPCMAP 岩井袋港",
+          "url": "https://www.jpcmap.com/fishing/map/chiba/nanbou/iwaifukuro-port",
+          "type": "private",
+          "note": "駐車場・トイレなし、路駐禁止、地磯立入禁止報告、魚種"
+        },
+        {
+          "name": "釣り広場 岩井袋港",
+          "url": "https://chiba.turihiroba.com/turiba/tibaiwaibukurokou.html",
+          "type": "private",
+          "note": "看板写真の説明：路駐・地磯立入禁止、アオリイカ4/1–10/31"
+        },
+        {
+          "name": "全国漁港Navi 岩井袋漁港",
+          "url": "https://fishing-port.jp/fishingpordetail/iwaibukuro/",
+          "type": "private",
+          "note": "町管理・第1種との記載、アオリイカ9/1–12/31との相違"
+        },
+        {
+          "name": "つれるん 岩井袋港",
+          "url": "https://tsurerun.com/spots/iwaibukuro-port",
+          "type": "private",
+          "note": "東防波堤立入禁止、駐車禁止、外灯不足の二次情報"
+        },
+        {
+          "name": "千葉県 海面遊漁ルール",
+          "url": "https://www.pref.chiba.lg.jp/suisan/makiesa.html",
+          "type": "official",
+          "note": "一般遊漁規則、個別許可ではない"
+        },
+        {
+          "name": "千葉海区漁業調整委員会指示",
+          "url": "https://www.pref.chiba.lg.jp/kaiku/kaikushiji/",
+          "type": "official",
+          "note": "現行指示一覧に当該アオリイカ禁漁期間の記載なし、地域規則否定にはならない"
+        }
+      ],
+      "notes": "公式全面禁止とは断定しない。管理者の個別規則未取得。起点サイトの個別記事未発見。",
+      "integrated_into_mfl": false
     }
   ]
 }
