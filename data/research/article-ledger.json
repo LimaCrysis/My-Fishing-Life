@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 59,
+  "unique_confirmed_articles_in_this_ledger": 65,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -545,6 +545,60 @@
       "checked_on": "2026-11-29",
       "status": "read",
       "note": "2025年11月更新の紹介サイトに基づく駐車スペース立入禁止報告"
+    },
+    {
+      "title": "JPCMAP 岩井袋港",
+      "url": "https://www.jpcmap.com/fishing/map/chiba/nanbou/iwaifukuro-port",
+      "source_type": "private",
+      "note": "駐車場・トイレなし、路駐禁止、地磯立入禁止報告、魚種",
+      "place_id": "kyonan-iwaibukuro-port",
+      "checked_on": "2026-11-30",
+      "status": "read"
+    },
+    {
+      "title": "釣り広場 岩井袋港",
+      "url": "https://chiba.turihiroba.com/turiba/tibaiwaibukurokou.html",
+      "source_type": "private",
+      "note": "看板写真の説明：路駐・地磯立入禁止、アオリイカ4/1–10/31",
+      "place_id": "kyonan-iwaibukuro-port",
+      "checked_on": "2026-11-30",
+      "status": "read"
+    },
+    {
+      "title": "全国漁港Navi 岩井袋漁港",
+      "url": "https://fishing-port.jp/fishingpordetail/iwaibukuro/",
+      "source_type": "private",
+      "note": "町管理・第1種との記載、アオリイカ9/1–12/31との相違",
+      "place_id": "kyonan-iwaibukuro-port",
+      "checked_on": "2026-11-30",
+      "status": "read"
+    },
+    {
+      "title": "つれるん 岩井袋港",
+      "url": "https://tsurerun.com/spots/iwaibukuro-port",
+      "source_type": "private",
+      "note": "東防波堤立入禁止、駐車禁止、外灯不足の二次情報",
+      "place_id": "kyonan-iwaibukuro-port",
+      "checked_on": "2026-11-30",
+      "status": "read"
+    },
+    {
+      "title": "千葉県 海面遊漁ルール",
+      "url": "https://www.pref.chiba.lg.jp/suisan/makiesa.html",
+      "source_type": "official",
+      "note": "一般遊漁規則、個別許可ではない",
+      "place_id": "kyonan-iwaibukuro-port",
+      "checked_on": "2026-11-30",
+      "status": "read"
+    },
+    {
+      "title": "千葉海区漁業調整委員会指示",
+      "url": "https://www.pref.chiba.lg.jp/kaiku/kaikushiji/",
+      "source_type": "official",
+      "note": "現行指示一覧に当該アオリイカ禁漁期間の記載なし、地域規則否定にはならない",
+      "place_id": "kyonan-iwaibukuro-port",
+      "checked_on": "2026-11-30",
+      "status": "read"
     }
   ]
 }
