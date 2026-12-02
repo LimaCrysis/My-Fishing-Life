@@ -1461,6 +1461,80 @@
       ],
       "notes": "公式全面禁止とは断定しない。管理者の個別規則未取得。起点サイトの個別記事未発見。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "minamiboso-iwai-beach",
+      "name": "岩井海岸（砂浜のみ）",
+      "region": "千葉県南房総市久枝・高崎",
+      "status": "hold",
+      "review_state": "official_fishing_suitability_confirmed_parking_and_local_rules_pending",
+      "verified_on": "2026-12-02",
+      "findings": {
+        "fishing_permission": "県公式観光が釣り適性を明記。個別区域・時間・方法の許可は未確認",
+        "parking": "公式あり、民間70台と300台の相違",
+        "parking_hours": null,
+        "parking_price": "民間無料、通年条件未確認",
+        "toilets": "市管理24時間通年（高崎1333-2）",
+        "fence": null,
+        "safety": "砂浜のみ対象、突堤・テトラ・河口は対象外、遊泳者との分離",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介あり、個別規則未確認",
+        "fish_species": [
+          "シロギス",
+          "ヒラメ",
+          "マゴチ",
+          "シーバス"
+        ],
+        "haze_suitability": "マハゼ実績未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "千葉県公式観光 岩井海水浴場",
+          "url": "https://maruchiba.jp/spot/detail_10699.html",
+          "type": "official",
+          "note": "釣りに適した海岸と明記、駐車場あり、期間外遊泳自粛"
+        },
+        {
+          "name": "千葉県公式観光 岩井海岸",
+          "url": "https://maruchiba.jp/spot/detail_11019.html",
+          "type": "official",
+          "note": "釣り客の来訪、駐車場あり"
+        },
+        {
+          "name": "千葉県公式観光 岩井海岸トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10966.html",
+          "type": "official",
+          "note": "市管理、24時間通年、高崎1333-2"
+        },
+        {
+          "name": "千葉おでかけ取材班",
+          "url": "https://cis-natcon.com/minamiboso/iwaiumi/index.html",
+          "type": "private",
+          "note": "2022年夏の無料駐車場・常設トイレ"
+        },
+        {
+          "name": "ウォーカープラス",
+          "url": "https://www.walkerplus.com/spot/ar0312s12156/data.html",
+          "type": "private",
+          "note": "2026年7月17日〜8月16日、無料70台"
+        },
+        {
+          "name": "サンセットビーチインかわな",
+          "url": "https://beach-kawana.com/iwai/beach/",
+          "type": "private",
+          "note": "砂浜のキス投げ釣り紹介、現地掲示の紹介"
+        },
+        {
+          "name": "つれるん",
+          "url": "https://tsurerun.com/spots/iwai-beach",
+          "type": "private",
+          "note": "シロギス・ヒラメ・マゴチ・シーバス紹介、駐車300台との相違"
+        }
+      ],
+      "notes": "起点サイト個別記事未発見。2026年海水浴期間は民間資料で7/17〜8/16。県公式の期間外遊泳自粛は釣り禁止とは異なる。",
+      "integrated_into_mfl": false
     }
   ]
 }
