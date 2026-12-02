@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 65,
+  "unique_confirmed_articles_in_this_ledger": 72,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -598,6 +598,69 @@
       "note": "現行指示一覧に当該アオリイカ禁漁期間の記載なし、地域規則否定にはならない",
       "place_id": "kyonan-iwaibukuro-port",
       "checked_on": "2026-11-30",
+      "status": "read"
+    },
+    {
+      "title": "千葉県公式観光 岩井海水浴場",
+      "url": "https://maruchiba.jp/spot/detail_10699.html",
+      "source_type": "official",
+      "note": "釣りに適した海岸と明記、駐車場あり、期間外遊泳自粛",
+      "place_id": "minamiboso-iwai-beach",
+      "checked_on": "2026-12-02",
+      "status": "read"
+    },
+    {
+      "title": "千葉県公式観光 岩井海岸",
+      "url": "https://maruchiba.jp/spot/detail_11019.html",
+      "source_type": "official",
+      "note": "釣り客の来訪、駐車場あり",
+      "place_id": "minamiboso-iwai-beach",
+      "checked_on": "2026-12-02",
+      "status": "read"
+    },
+    {
+      "title": "千葉県公式観光 岩井海岸トイレ",
+      "url": "https://maruchiba.jp/spot/detail_10966.html",
+      "source_type": "official",
+      "note": "市管理、24時間通年、高崎1333-2",
+      "place_id": "minamiboso-iwai-beach",
+      "checked_on": "2026-12-02",
+      "status": "read"
+    },
+    {
+      "title": "千葉おでかけ取材班",
+      "url": "https://cis-natcon.com/minamiboso/iwaiumi/index.html",
+      "source_type": "private",
+      "note": "2022年夏の無料駐車場・常設トイレ",
+      "place_id": "minamiboso-iwai-beach",
+      "checked_on": "2026-12-02",
+      "status": "read"
+    },
+    {
+      "title": "ウォーカープラス",
+      "url": "https://www.walkerplus.com/spot/ar0312s12156/data.html",
+      "source_type": "private",
+      "note": "2026年7月17日〜8月16日、無料70台",
+      "place_id": "minamiboso-iwai-beach",
+      "checked_on": "2026-12-02",
+      "status": "read"
+    },
+    {
+      "title": "サンセットビーチインかわな",
+      "url": "https://beach-kawana.com/iwai/beach/",
+      "source_type": "private",
+      "note": "砂浜のキス投げ釣り紹介、現地掲示の紹介",
+      "place_id": "minamiboso-iwai-beach",
+      "checked_on": "2026-12-02",
+      "status": "read"
+    },
+    {
+      "title": "つれるん",
+      "url": "https://tsurerun.com/spots/iwai-beach",
+      "source_type": "private",
+      "note": "シロギス・ヒラメ・マゴチ・シーバス紹介、駐車300台との相違",
+      "place_id": "minamiboso-iwai-beach",
+      "checked_on": "2026-12-02",
       "status": "read"
     }
   ]
