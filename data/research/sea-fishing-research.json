@@ -1535,6 +1535,127 @@
       ],
       "notes": "起点サイト個別記事未発見。2026年海水浴期間は民間資料で7/17〜8/16。県公式の期間外遊泳自粛は釣り禁止とは異なる。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "minamiboso-haraoka-beach",
+      "name": "原岡海岸（砂浜のみ）",
+      "region": "千葉県南房総市富浦町原岡",
+      "status": "hold",
+      "verified_on": "2026-12-03",
+      "review_state": "local_rules_and_parking_pending",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "20・30台の相違、無料報告",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "市管理24時間通年、原岡210-1",
+        "fence": null,
+        "safety": "砂浜のみ、桟橋・河口除外",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介",
+        "fish_species": [
+          "シロギス",
+          "マゴチ",
+          "ヒラメ",
+          "シーバス",
+          "クロダイ",
+          "ハゼ"
+        ],
+        "fish_species_note": "砂浜・桟橋・河口混合",
+        "haze_suitability": "周辺河口情報のみ",
+        "field_video": null,
+        "construction_restrictions": null,
+        "pier_restrictions": "過去の立入禁止報告、現況未確認"
+      },
+      "sources": [
+        {
+          "name": "南房総市・海水浴場条例",
+          "url": "https://www.city.minamiboso.chiba.jp/0000018819.html",
+          "type": "official",
+          "note": "12/4再確認：砂浜駐車禁止、危険器具規定。一般竿釣り一律禁止とは断定不可"
+        },
+        {
+          "name": "原岡桟橋公衆トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10975.html",
+          "type": "official",
+          "note": "前日日報復旧：市管理24時間通年"
+        },
+        {
+          "name": "原岡海水浴場",
+          "url": "https://www.kujukuri.org/beach/minamiboso/haraoka.html",
+          "type": "npo",
+          "note": "前日日報復旧：無料30台"
+        },
+        {
+          "name": "原岡海水浴場",
+          "url": "https://www.japan47go.travel/ja/detail/e871f029-2593-460a-8009-fd46e5f33095",
+          "type": "tourism",
+          "note": "前日日報復旧：無料20台、2023年日程"
+        },
+        {
+          "name": "原岡海岸",
+          "url": "https://www.turi-portal.com/teibo/1038",
+          "type": "private",
+          "note": "前日日報復旧：魚種・桟橋過去規制"
+        }
+      ],
+      "notes": "12/3日報から復旧。12/4条例案内再確認、砂浜駐車禁止。その他前日資料は再閲覧していない。",
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "minamiboso-tatara-kitahama",
+      "name": "多田良北浜海岸（砂浜のみ）",
+      "region": "千葉県南房総市富浦町多田良",
+      "status": "hold",
+      "verified_on": "2026-12-04",
+      "review_state": "shore_fishing_and_year_round_parking_pending",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "県公式観光：キャンプ場外・防潮堤沿い無料、民間季節情報30台",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "民間季節情報あり無料、通年未確認",
+        "fence": null,
+        "safety": "遠浅砂浜約500m、遊泳者と分離、磯除外",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "シロギス",
+          "アジ"
+        ],
+        "fish_species_note": "公式観光のボート釣り紹介、陸釣り実績ではない",
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "多田良北浜海水浴場",
+          "url": "https://maruchiba.jp/spot/detail_10499.html",
+          "type": "official",
+          "note": "無料駐車場、遠浅500m、ボート釣りキス・アジ"
+        },
+        {
+          "name": "じゃらん 多田良北浜海水浴場",
+          "url": "https://www.jalan.net/theme/beach/chiba/12_beach25.html",
+          "type": "private",
+          "note": "2026年季節情報：無料30台、無料トイレ、遊泳9–16時予定"
+        },
+        {
+          "name": "南房総市 遊漁者の皆さんへ",
+          "url": "https://www.city.minamiboso.chiba.jp/0000011914.html",
+          "type": "official",
+          "note": "漁業権対象種採捕禁止、ゴミ持帰り"
+        },
+        {
+          "name": "南房総市・海水浴場条例",
+          "url": "https://www.city.minamiboso.chiba.jp/0000018819.html",
+          "type": "official",
+          "note": "12/4再確認：砂浜駐車禁止、危険器具規定。一般竿釣り一律禁止とは断定不可"
+        }
+      ],
+      "notes": "市条例案内：砂浜駐車禁止。危険器具規定あり、竿釣り一律禁止とは断定しない。海水浴期間外の遊泳自粛は釣り禁止とは別。起点サイト個別記事未発見。",
+      "integrated_into_mfl": false
     }
   ]
 }
