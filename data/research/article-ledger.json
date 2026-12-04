@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 72,
+  "unique_confirmed_articles_in_this_ledger": 80,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -662,6 +662,78 @@
       "place_id": "minamiboso-iwai-beach",
       "checked_on": "2026-12-02",
       "status": "read"
+    },
+    {
+      "place_id": "minamiboso-haraoka-beach",
+      "checked_on": "2026-12-03",
+      "source_type": "official",
+      "title": "南房総市・海水浴場条例",
+      "url": "https://www.city.minamiboso.chiba.jp/0000018819.html",
+      "note": "12/4再確認：砂浜駐車禁止、危険器具規定。一般竿釣り一律禁止とは断定不可",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "place_id": "minamiboso-haraoka-beach",
+      "checked_on": "2026-12-03",
+      "source_type": "official",
+      "title": "原岡桟橋公衆トイレ",
+      "url": "https://maruchiba.jp/spot/detail_10975.html",
+      "note": "前日日報復旧：市管理24時間通年",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "place_id": "minamiboso-haraoka-beach",
+      "checked_on": "2026-12-03",
+      "source_type": "npo",
+      "title": "原岡海水浴場",
+      "url": "https://www.kujukuri.org/beach/minamiboso/haraoka.html",
+      "note": "前日日報復旧：無料30台",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "place_id": "minamiboso-haraoka-beach",
+      "checked_on": "2026-12-03",
+      "source_type": "tourism",
+      "title": "原岡海水浴場",
+      "url": "https://www.japan47go.travel/ja/detail/e871f029-2593-460a-8009-fd46e5f33095",
+      "note": "前日日報復旧：無料20台、2023年日程",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "place_id": "minamiboso-haraoka-beach",
+      "checked_on": "2026-12-03",
+      "source_type": "private",
+      "title": "原岡海岸",
+      "url": "https://www.turi-portal.com/teibo/1038",
+      "note": "前日日報復旧：魚種・桟橋過去規制",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "place_id": "minamiboso-tatara-kitahama",
+      "checked_on": "2026-12-04",
+      "source_type": "official",
+      "title": "多田良北浜海水浴場",
+      "url": "https://maruchiba.jp/spot/detail_10499.html",
+      "note": "無料駐車場、遠浅500m、ボート釣りキス・アジ",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "place_id": "minamiboso-tatara-kitahama",
+      "checked_on": "2026-12-04",
+      "source_type": "private",
+      "title": "じゃらん 多田良北浜海水浴場",
+      "url": "https://www.jalan.net/theme/beach/chiba/12_beach25.html",
+      "note": "2026年季節情報：無料30台、無料トイレ、遊泳9–16時予定",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "place_id": "minamiboso-tatara-kitahama",
+      "checked_on": "2026-12-04",
+      "source_type": "official",
+      "title": "南房総市 遊漁者の皆さんへ",
+      "url": "https://www.city.minamiboso.chiba.jp/0000011914.html",
+      "note": "漁業権対象種採捕禁止、ゴミ持帰り",
+      "status": "retrieved_text_reviewed"
     }
   ]
 }
