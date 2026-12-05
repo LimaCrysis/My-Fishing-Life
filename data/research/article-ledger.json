@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 80,
+  "unique_confirmed_articles_in_this_ledger": 87,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -733,6 +733,69 @@
       "title": "南房総市 遊漁者の皆さんへ",
       "url": "https://www.city.minamiboso.chiba.jp/0000011914.html",
       "note": "漁業権対象種採捕禁止、ゴミ持帰り",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "千葉県公式観光・豊岡海水浴場",
+      "url": "https://maruchiba.jp/spot/detail_10706.html",
+      "source_type": "official",
+      "note": "駐車10台、砂浜・岩場",
+      "place_id": "minamiboso-toyooka-beach",
+      "checked_on": "2026-12-05",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "千葉県公式観光・2026海水浴場特集",
+      "url": "https://maruchiba.jp/feature/detail_134.html",
+      "source_type": "official",
+      "note": "7/17〜8/16、トイレあり",
+      "place_id": "minamiboso-toyooka-beach",
+      "checked_on": "2026-12-05",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "南房総市移住定住情報・2026海水浴場",
+      "url": "https://www.minamibosocity-iju.jp/news/5626/",
+      "source_type": "official",
+      "note": "豊岡無料約10台、トイレ2、岩井無料約70台、多田良キャンプ場有料約50台",
+      "place_id": "minamiboso-toyooka-beach",
+      "checked_on": "2026-12-05",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "じゃらん・豊岡海水浴場",
+      "url": "https://www.jalan.net/theme/beach/chiba/12_beach29.html",
+      "source_type": "private",
+      "note": "無料20台、季節情報",
+      "place_id": "minamiboso-toyooka-beach",
+      "checked_on": "2026-12-05",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "豊岡海岸釣り場情報",
+      "url": "https://www.bonjourphoto.yokohama/toyooka-beach-chiba.html",
+      "source_type": "private",
+      "note": "砂浜ちょい投げでキス・ハゼ等、許可の根拠ではない",
+      "place_id": "minamiboso-toyooka-beach",
+      "checked_on": "2026-12-05",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "釣りネオ・豊岡海水浴場",
+      "url": "https://tsurineo.com/p/rkt3b0sv",
+      "source_type": "private",
+      "note": "キス、岸釣り許可未確認",
+      "place_id": "minamiboso-toyooka-beach",
+      "checked_on": "2026-12-05",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "九十九里ライフセービングクラブ・豊岡",
+      "url": "https://www.kujukuri.org/beach/minamiboso/toyooka.html",
+      "source_type": "npo",
+      "note": "2010年度50台、岩場の流れ注意",
+      "place_id": "minamiboso-toyooka-beach",
+      "checked_on": "2026-12-05",
       "status": "retrieved_text_reviewed"
     }
   ]
