@@ -1534,7 +1534,19 @@
         }
       ],
       "notes": "起点サイト個別記事未発見。2026年海水浴期間は民間資料で7/17〜8/16。県公式の期間外遊泳自粛は釣り禁止とは異なる。",
-      "integrated_into_mfl": false
+      "integrated_into_mfl": false,
+      "supplements": [
+        {
+          "verified_on": "2026-12-05",
+          "note": "2026夏季無料約70台・トイレ5箇所ほか仮設。通年条件未確認",
+          "source": {
+            "name": "南房総市移住定住情報・2026海水浴場",
+            "url": "https://www.minamibosocity-iju.jp/news/5626/",
+            "type": "official"
+          },
+          "integrated_into_mfl": false
+        }
+      ]
     },
     {
       "id": "minamiboso-haraoka-beach",
@@ -1655,6 +1667,96 @@
         }
       ],
       "notes": "市条例案内：砂浜駐車禁止。危険器具規定あり、竿釣り一律禁止とは断定しない。海水浴期間外の遊泳自粛は釣り禁止とは別。起点サイト個別記事未発見。",
+      "integrated_into_mfl": false,
+      "supplements": [
+        {
+          "verified_on": "2026-12-05",
+          "note": "2026夏季キャンプ場有料約50台。既存の場外無料駐車情報とは区別し、位置・利用条件要確認",
+          "source": {
+            "name": "南房総市移住定住情報・2026海水浴場",
+            "url": "https://www.minamibosocity-iju.jp/news/5626/",
+            "type": "official"
+          },
+          "integrated_into_mfl": false
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-toyooka-beach",
+      "name": "豊岡海岸（砂浜のみ）",
+      "region": "千葉県南房総市富浦町豊岡",
+      "status": "hold",
+      "review_state": "shore_permission_and_year_round_parking_pending",
+      "verified_on": "2026-12-05",
+      "findings": {
+        "fishing_permission": null,
+        "parking_capacity": 10,
+        "parking_price": "2026夏季無料",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "2026夏季2箇所、通年未確認",
+        "fence": null,
+        "safety": "砂浜のみ、岩場の流れ・遊泳者に注意",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "シロギス",
+          "ハゼ",
+          "メゴチ",
+          "マゴチ",
+          "ヒラメ"
+        ],
+        "fish_species_source": "private",
+        "haze_suitability": "民間対象魚情報のみ、マハゼ実釣未確認",
+        "field_video": null,
+        "construction_restrictions": null,
+        "swimming_season_2026": "7/17〜8/16"
+      },
+      "sources": [
+        {
+          "name": "千葉県公式観光・豊岡海水浴場",
+          "url": "https://maruchiba.jp/spot/detail_10706.html",
+          "type": "official",
+          "note": "駐車10台、砂浜・岩場"
+        },
+        {
+          "name": "千葉県公式観光・2026海水浴場特集",
+          "url": "https://maruchiba.jp/feature/detail_134.html",
+          "type": "official",
+          "note": "7/17〜8/16、トイレあり"
+        },
+        {
+          "name": "南房総市移住定住情報・2026海水浴場",
+          "url": "https://www.minamibosocity-iju.jp/news/5626/",
+          "type": "official",
+          "note": "豊岡無料約10台、トイレ2、岩井無料約70台、多田良キャンプ場有料約50台"
+        },
+        {
+          "name": "じゃらん・豊岡海水浴場",
+          "url": "https://www.jalan.net/theme/beach/chiba/12_beach29.html",
+          "type": "private",
+          "note": "無料20台、季節情報"
+        },
+        {
+          "name": "豊岡海岸釣り場情報",
+          "url": "https://www.bonjourphoto.yokohama/toyooka-beach-chiba.html",
+          "type": "private",
+          "note": "砂浜ちょい投げでキス・ハゼ等、許可の根拠ではない"
+        },
+        {
+          "name": "釣りネオ・豊岡海水浴場",
+          "url": "https://tsurineo.com/p/rkt3b0sv",
+          "type": "private",
+          "note": "キス、岸釣り許可未確認"
+        },
+        {
+          "name": "九十九里ライフセービングクラブ・豊岡",
+          "url": "https://www.kujukuri.org/beach/minamiboso/toyooka.html",
+          "type": "npo",
+          "note": "2010年度50台、岩場の流れ注意"
+        }
+      ],
+      "notes": "駐車台数は県公式10台を優先。民間20台、2010年度50台。岸釣り許可未確認。",
       "integrated_into_mfl": false
     }
   ]
