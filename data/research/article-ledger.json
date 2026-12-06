@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 87,
+  "unique_confirmed_articles_in_this_ledger": 95,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -796,6 +796,78 @@
       "note": "2010年度50台、岩場の流れ注意",
       "place_id": "minamiboso-toyooka-beach",
       "checked_on": "2026-12-05",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "大房岬自然公園・利用案内",
+      "url": "https://taibusa-misaki.jp/mp/riyou",
+      "source_type": "official",
+      "note": "動植物採取禁止、一般車両進入禁止。竿釣り例外未確認",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "大房岬自然公園・公式トップ",
+      "url": "https://taibusa-misaki.jp/?sa=X&ved=2ahUKEwjFpsqvgqWEAxUDNPkAHRjaA_IQyK4DegQIAxAp",
+      "source_type": "official",
+      "note": "南けい船場は2017年台風崩落により立入禁止",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "大房岬自然公園・キャンプ利用案内",
+      "url": "https://taibusa-misaki.jp/mp/campriyou",
+      "source_type": "official",
+      "note": "公共駐車場無料・24時間出入り可能。釣行目的の利用条件未確認",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "千葉県・大房岬自然公園施設",
+      "url": "https://www.pref.chiba.lg.jp/shizen/kouen/shizenkouen/kouenshisetsu-annai/taibusamisaki-shizenkouen.html",
+      "source_type": "official",
+      "note": "指定管理者NPO法人千葉自然学校、0470-33-4551",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "千葉県バリアフリーマップ",
+      "url": "https://wwwp.pref.chiba.lg.jp/pbbfmap/facility/2450",
+      "source_type": "official",
+      "note": "一般駐車場・トイレあり、設備は点在",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "公園ニュースレターNo.108",
+      "url": "https://taibusa-misaki.jp/mrmm/mediaorg/tayori_23_0.pdf#page=1",
+      "source_type": "official",
+      "note": "約2016年の釣り紹介、メジナ・クロダイ・カワハギ。現行許可の根拠にしない",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "大房岬自然公園の磯の釣り場",
+      "url": "https://www.bonjourphoto.yokohama/taibusa-misaki-iso-fishing.html",
+      "source_type": "private",
+      "note": "岩盤・ゴロタ、柵照明なし、駐車普通車100台との紹介",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "FishCast・大房岬",
+      "url": "https://fishcast.jp/spots/taibusa-misaki",
+      "source_type": "private",
+      "note": "海方面園路の通行禁止報告、公式原文未確認",
+      "place_id": "minamiboso-taibusa-misaki",
+      "checked_on": "2026-12-06",
       "status": "retrieved_text_reviewed"
     }
   ]
