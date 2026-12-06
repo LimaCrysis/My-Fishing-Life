@@ -1758,6 +1758,90 @@
       ],
       "notes": "駐車台数は県公式10台を優先。民間20台、2010年度50台。岸釣り許可未確認。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "minamiboso-taibusa-misaki",
+      "name": "大房岬自然公園周辺（自然海岸）",
+      "region": "千葉県南房総市富浦町多田良",
+      "status": "hold",
+      "review_state": "harvesting_rule_and_safe_access_unverified",
+      "verified_on": "2026-12-06",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "公共駐車場あり、普通車100台は民間情報",
+        "parking_price": "無料（管理者キャンプ案内）",
+        "parking_hours": "24時間出入り可能（同案内）",
+        "parking_year_round": null,
+        "toilets": "県公式確認、釣り座近傍・夜間利用未確認",
+        "fence": "磯に柵なしとの民間情報",
+        "safety": "岩盤・ゴロタ・崖、潮位による孤立リスク。安全な経路未確認",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "メジナ",
+          "クロダイ",
+          "カワハギ"
+        ],
+        "fish_species_source": "historical_official_newsletter",
+        "haze_suitability": "未確認",
+        "field_video": null,
+        "construction_restrictions": "南けい船場は公式立入禁止。海方面園路通行禁止は民間報告のみ",
+        "excluded_subareas": [
+          "南けい船場"
+        ]
+      },
+      "sources": [
+        {
+          "name": "大房岬自然公園・利用案内",
+          "url": "https://taibusa-misaki.jp/mp/riyou",
+          "type": "official",
+          "note": "動植物採取禁止、一般車両進入禁止。竿釣り例外未確認"
+        },
+        {
+          "name": "大房岬自然公園・公式トップ",
+          "url": "https://taibusa-misaki.jp/?sa=X&ved=2ahUKEwjFpsqvgqWEAxUDNPkAHRjaA_IQyK4DegQIAxAp",
+          "type": "official",
+          "note": "南けい船場は2017年台風崩落により立入禁止"
+        },
+        {
+          "name": "大房岬自然公園・キャンプ利用案内",
+          "url": "https://taibusa-misaki.jp/mp/campriyou",
+          "type": "official",
+          "note": "公共駐車場無料・24時間出入り可能。釣行目的の利用条件未確認"
+        },
+        {
+          "name": "千葉県・大房岬自然公園施設",
+          "url": "https://www.pref.chiba.lg.jp/shizen/kouen/shizenkouen/kouenshisetsu-annai/taibusamisaki-shizenkouen.html",
+          "type": "official",
+          "note": "指定管理者NPO法人千葉自然学校、0470-33-4551"
+        },
+        {
+          "name": "千葉県バリアフリーマップ",
+          "url": "https://wwwp.pref.chiba.lg.jp/pbbfmap/facility/2450",
+          "type": "official",
+          "note": "一般駐車場・トイレあり、設備は点在"
+        },
+        {
+          "name": "公園ニュースレターNo.108",
+          "url": "https://taibusa-misaki.jp/mrmm/mediaorg/tayori_23_0.pdf#page=1",
+          "type": "official",
+          "note": "約2016年の釣り紹介、メジナ・クロダイ・カワハギ。現行許可の根拠にしない"
+        },
+        {
+          "name": "大房岬自然公園の磯の釣り場",
+          "url": "https://www.bonjourphoto.yokohama/taibusa-misaki-iso-fishing.html",
+          "type": "private",
+          "note": "岩盤・ゴロタ、柵照明なし、駐車普通車100台との紹介"
+        },
+        {
+          "name": "FishCast・大房岬",
+          "url": "https://fishcast.jp/spots/taibusa-misaki",
+          "type": "private",
+          "note": "海方面園路の通行禁止報告、公式原文未確認"
+        }
+      ],
+      "notes": "現行利用案内の動植物採取禁止と旧ニュースレターの釣り紹介の適用関係未確定。持ち帰りを含む竿釣り可否を管理者確認するまで採用しない。",
+      "integrated_into_mfl": false
     }
   ]
 }
