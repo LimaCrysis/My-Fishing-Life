@@ -1842,6 +1842,75 @@
       ],
       "notes": "現行利用案内の動植物採取禁止と旧ニュースレターの釣り紹介の適用関係未確定。持ち帰りを含む竿釣り可否を管理者確認するまで採用しない。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-nago-beach",
+      "name": "那古海岸（砂浜のみ）",
+      "region": "千葉県館山市那古",
+      "status": "hold",
+      "review_state": "parking_conditions_and_fishing_permission_unverified",
+      "verified_on": "2026-12-07",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "県安房土木事務所管理の海岸駐車場あり",
+        "parking_price": null,
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "館山市管理、那古1672-18。令和3年度カルテでは24時間、現行時間未確認",
+        "fence": null,
+        "safety": "砂浜のみ、桟橋・河口・岩場は対象外。水上バイクとの混在・駐車混雑の住民申告あり",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介あり、公式未確認",
+        "fish_species": [
+          "シロギス",
+          "スズキ",
+          "ヒラメ",
+          "マゴチ"
+        ],
+        "haze_suitability": "未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "館山市・市長への手紙 令和7年8月",
+          "url": "https://www.city.tateyama.chiba.jp/files/300395428.pdf#page=1",
+          "type": "official",
+          "note": "2025-08-29回答。海岸・駐車場は安房土木事務所、トイレは市管理。混雑は住民申告で現況未確認"
+        },
+        {
+          "name": "館山市公共施設カルテ",
+          "url": "https://www.city.tateyama.chiba.jp/files/300385368.pdf#page=26",
+          "type": "official",
+          "note": "令和3年度基準、那古1672-18、24時間開放の旧情報"
+        },
+        {
+          "name": "館山市公共施設個別施設計画",
+          "url": "https://www.city.tateyama.chiba.jp/files/300398369.pdf#page=6",
+          "type": "official",
+          "note": "那古海岸公衆トイレ所在地確認"
+        },
+        {
+          "name": "那古海岸の釣り場情報",
+          "url": "https://www.bonjourphoto.yokohama/nagokaigan.html",
+          "type": "private",
+          "note": "砂浜の投げ釣り・ルアー紹介。個別許可ではない"
+        },
+        {
+          "name": "館山市海水浴場条例",
+          "url": "https://www.city.tateyama.chiba.jp/minato/page100350.html",
+          "type": "official",
+          "note": "砂浜駐車・複数区画占有等の規制。那古への適用範囲未確認"
+        },
+        {
+          "name": "館山市・釣り磯遊びのルール",
+          "url": "https://www.city.tateyama.chiba.jp/nousuisan/page100024.html",
+          "type": "official",
+          "note": "漁業権対象種の採捕規制、釣具ゴミ持ち帰り"
+        }
+      ],
+      "notes": "2025年8月市回答で管理者確定。海水浴場条例の那古への適用範囲未確認。",
+      "integrated_into_mfl": false
     }
   ]
 }
