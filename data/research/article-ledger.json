@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 95,
+  "unique_confirmed_articles_in_this_ledger": 101,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -868,6 +868,60 @@
       "note": "海方面園路の通行禁止報告、公式原文未確認",
       "place_id": "minamiboso-taibusa-misaki",
       "checked_on": "2026-12-06",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "館山市・市長への手紙 令和7年8月",
+      "url": "https://www.city.tateyama.chiba.jp/files/300395428.pdf#page=1",
+      "source_type": "official",
+      "note": "2025-08-29回答。海岸・駐車場は安房土木事務所、トイレは市管理。混雑は住民申告で現況未確認",
+      "place_id": "tateyama-nago-beach",
+      "checked_on": "2026-12-07",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "館山市公共施設カルテ",
+      "url": "https://www.city.tateyama.chiba.jp/files/300385368.pdf#page=26",
+      "source_type": "official",
+      "note": "令和3年度基準、那古1672-18、24時間開放の旧情報",
+      "place_id": "tateyama-nago-beach",
+      "checked_on": "2026-12-07",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "館山市公共施設個別施設計画",
+      "url": "https://www.city.tateyama.chiba.jp/files/300398369.pdf#page=6",
+      "source_type": "official",
+      "note": "那古海岸公衆トイレ所在地確認",
+      "place_id": "tateyama-nago-beach",
+      "checked_on": "2026-12-07",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "那古海岸の釣り場情報",
+      "url": "https://www.bonjourphoto.yokohama/nagokaigan.html",
+      "source_type": "private",
+      "note": "砂浜の投げ釣り・ルアー紹介。個別許可ではない",
+      "place_id": "tateyama-nago-beach",
+      "checked_on": "2026-12-07",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "館山市海水浴場条例",
+      "url": "https://www.city.tateyama.chiba.jp/minato/page100350.html",
+      "source_type": "official",
+      "note": "砂浜駐車・複数区画占有等の規制。那古への適用範囲未確認",
+      "place_id": "tateyama-nago-beach",
+      "checked_on": "2026-12-07",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "館山市・釣り磯遊びのルール",
+      "url": "https://www.city.tateyama.chiba.jp/nousuisan/page100024.html",
+      "source_type": "official",
+      "note": "漁業権対象種の採捕規制、釣具ゴミ持ち帰り",
+      "place_id": "tateyama-nago-beach",
+      "checked_on": "2026-12-07",
       "status": "retrieved_text_reviewed"
     }
   ]
