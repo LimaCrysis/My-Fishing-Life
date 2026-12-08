@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 101,
+  "unique_confirmed_articles_in_this_ledger": 106,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -922,6 +922,51 @@
       "note": "漁業権対象種の採捕規制、釣具ゴミ持ち帰り",
       "place_id": "tateyama-nago-beach",
       "checked_on": "2026-12-07",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "館山市内の海水浴場",
+      "url": "https://www.city.tateyama.chiba.jp/shoukan/page000033.html",
+      "source_type": "official",
+      "note": "2026-08-23更新、無料約300台、砂浜約900m、トイレ、津波避難地図。海水浴場閉鎖は釣り禁止を意味しない",
+      "place_id": "tateyama-hojo-beach",
+      "checked_on": "2026-12-08",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "北条海岸地域リーダー公衆トイレ",
+      "url": "https://maruchiba.jp/spot/detail_10907.html",
+      "source_type": "official",
+      "note": "市管理、北条2541-1地先、24時間通年",
+      "place_id": "tateyama-hojo-beach",
+      "checked_on": "2026-12-08",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "北条海岸バリアフリー案内",
+      "url": "https://maruchiba.jp/barrierfree/spot/detail_10584.html",
+      "source_type": "official",
+      "note": "無料約300台、海辺への階段、優先駐車区画、季節外監視員なし",
+      "place_id": "tateyama-hojo-beach",
+      "checked_on": "2026-12-08",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "海の釣り場情報・北条海岸",
+      "url": "https://tsuriba.info/spot/241",
+      "source_type": "private",
+      "note": "2025-09-30更新、2024年秋冬砂浜シロギス報告、夏季釣り不可との民間記載、ハゼは魚種一覧のみ",
+      "place_id": "tateyama-hojo-beach",
+      "checked_on": "2026-12-08",
+      "status": "retrieved_text_reviewed"
+    },
+    {
+      "title": "釣りポータル・北条海岸",
+      "url": "https://www.turi-portal.com/teibo/1043",
+      "source_type": "private",
+      "note": "2026-10-12更新、夏季釣り禁止との二次情報、投げ・ルアー紹介",
+      "place_id": "tateyama-hojo-beach",
+      "checked_on": "2026-12-08",
       "status": "retrieved_text_reviewed"
     }
   ]
