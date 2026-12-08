@@ -1911,6 +1911,71 @@
       ],
       "notes": "2025年8月市回答で管理者確定。海水浴場条例の那古への適用範囲未確認。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-hojo-beach",
+      "name": "北条海岸（砂浜のみ）",
+      "region": "千葉県館山市北条2307-46地先",
+      "status": "hold",
+      "review_state": "priority_parking_hours_and_fishing_permission_unverified",
+      "verified_on": "2026-12-08",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "市公式・県公式観光で約300台無料",
+        "parking_price": "無料（公式案内）",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "市管理、北条2541-1地先、24時間通年、多目的あり",
+        "fence": null,
+        "safety": "砂浜のみ、海辺への階段あり、突堤・汐入川河口は別扱い。季節外監視員なし、津波避難経路は市案内にリンク",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介あり、公式未確認",
+        "fish_species": [
+          "シロギス",
+          "イシモチ",
+          "メゴチ",
+          "スズキ",
+          "マゴチ",
+          "ヒラメ"
+        ],
+        "haze_suitability": "民間魚種一覧にハゼ、砂浜単独の実釣未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "館山市内の海水浴場",
+          "url": "https://www.city.tateyama.chiba.jp/shoukan/page000033.html",
+          "type": "official",
+          "note": "2026-08-23更新、無料約300台、砂浜約900m、トイレ、津波避難地図。海水浴場閉鎖は釣り禁止を意味しない"
+        },
+        {
+          "name": "北条海岸地域リーダー公衆トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10907.html",
+          "type": "official",
+          "note": "市管理、北条2541-1地先、24時間通年"
+        },
+        {
+          "name": "北条海岸バリアフリー案内",
+          "url": "https://maruchiba.jp/barrierfree/spot/detail_10584.html",
+          "type": "official",
+          "note": "無料約300台、海辺への階段、優先駐車区画、季節外監視員なし"
+        },
+        {
+          "name": "海の釣り場情報・北条海岸",
+          "url": "https://tsuriba.info/spot/241",
+          "type": "private",
+          "note": "2025-09-30更新、2024年秋冬砂浜シロギス報告、夏季釣り不可との民間記載、ハゼは魚種一覧のみ"
+        },
+        {
+          "name": "釣りポータル・北条海岸",
+          "url": "https://www.turi-portal.com/teibo/1043",
+          "type": "private",
+          "note": "2026-10-12更新、夏季釣り禁止との二次情報、投げ・ルアー紹介"
+        }
+      ],
+      "notes": "夏季海水浴場の釣り禁止は民間報告のみ。2026年海水浴場は8月23日閉鎖、市公式。駐車時間・通年利用・釣り可能区域未確認。東京湾奥釣り場探検隊館山市カテゴリ2記事は沖ノ島と夕日桟橋で北条なし。",
+      "integrated_into_mfl": false
     }
   ]
 }
