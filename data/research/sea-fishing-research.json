@@ -1976,6 +1976,94 @@
       ],
       "notes": "夏季海水浴場の釣り禁止は民間報告のみ。2026年海水浴場は8月23日閉鎖、市公式。駐車時間・通年利用・釣り可能区域未確認。東京湾奥釣り場探検隊館山市カテゴリ2記事は沖ノ島と夕日桟橋で北条なし。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-yuhi-pier",
+      "name": "館山夕日桟橋（許可区域のみ）",
+      "region": "千葉県館山市館山1564-1地先",
+      "status": "candidate",
+      "review_state": "conditional_official_permission_parking_hours_pending",
+      "verified_on": "2026-12-09",
+      "findings": {
+        "fishing_permission": "市公式で条件付き可。歩道側・先端・桟橋下は禁止",
+        "parking": "新井海岸公共駐車場約40台、無料（市公式）。渚の駅の釣り目的駐車不可との民間案内",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "新井海岸公衆トイレあり、時間未確認",
+        "fence": "手すり・救命浮環あり（民間写真説明）",
+        "safety": "船舶・歩行者共用、ライフジャケット推奨、テトラ不要",
+        "night_fishing_permission": null,
+        "opening_hours": "常時開放との民間情報、公式個別確認未了",
+        "casting_permission": "ちょい投げは下投げのみ、ルアーは足元・下投げのみ、上投げ横投げ禁止",
+        "fish_species": [
+          "シロギス",
+          "アジ",
+          "サバ",
+          "ソウダガツオ",
+          "カンパチ",
+          "サワラ",
+          "カサゴ",
+          "クロダイ"
+        ],
+        "haze_suitability": "マハゼ実釣未確認",
+        "field_video": null,
+        "construction_restrictions": "市12月1日更新で規制予定なし。3月3〜21日工事閉鎖履歴。寄港・イベント・荒天で閉鎖ありとの民間情報",
+        "rod_limit": 2,
+        "groundbait": "カゴ内のみ、散布禁止、使用後清掃",
+        "rod_rest": "手すりへの立て掛け・竿掛け禁止"
+      },
+      "sources": [
+        {
+          "name": "東京湾奥釣り場探検隊・館山夕日桟橋",
+          "url": "https://tokyoinnerbayfishing.net/chiba-ken/%E9%A4%A8%E5%B1%B1%E5%B8%82%E3%81%AE%E9%87%A3%E3%82%8A%E5%A0%B4/%E9%A4%A8%E5%B1%B1%E5%A4%95%E6%97%A5%E6%A1%9F%E6%A9%8B/",
+          "type": "private",
+          "note": "2025年記事。現行ルールは市公式優先"
+        },
+        {
+          "name": "館山市・館山夕日桟橋で釣りを楽しむ皆様へ",
+          "url": "https://www.city.tateyama.chiba.jp/minato/page100352.html",
+          "type": "official",
+          "note": "2026-11-13更新。条件付き釣り可、下投げ、竿2本、禁止区域"
+        },
+        {
+          "name": "館山市・館山夕日桟橋について",
+          "url": "https://www.city.tateyama.chiba.jp/minato/page100023.html",
+          "type": "official",
+          "note": "2026-12-01更新、規制予定なし、着岸情報あり"
+        },
+        {
+          "name": "千葉港湾事務所・釣り文化振興モデル港",
+          "url": "https://www.pa.ktr.mlit.go.jp/chiba/fishing/index.html",
+          "type": "official",
+          "note": "県管理、2024-08-07指定、近隣駐車場と公衆トイレ。2号防波堤は検討段階"
+        },
+        {
+          "name": "館山市内の海水浴場",
+          "url": "https://www.city.tateyama.chiba.jp/shoukan/page000033.html",
+          "type": "official",
+          "note": "新井海岸無料約40台、公衆トイレ。既出資料"
+        },
+        {
+          "name": "釣りあそびジャーナル・館山夕日桟橋",
+          "url": "https://tsuriasobi.net/fishing-spots/spot008/",
+          "type": "private",
+          "note": "新井海岸駐車場利用、常時開放・無料、手すり・浮環、寄港時等閉鎖、魚種"
+        },
+        {
+          "name": "館山市観光協会・桟橋工事のお知らせ",
+          "url": "https://tateyamacity.com/archives/33011",
+          "type": "tourism",
+          "note": "2026-03-03〜21の過去閉鎖"
+        },
+        {
+          "name": "釣りポータルJAPAN・館山夕日桟橋",
+          "url": "https://www.turi-portal.com/teibo/1044",
+          "type": "private",
+          "note": "魚種情報、旧釣法情報混在。市公式優先"
+        }
+      ],
+      "notes": "新規登録候補（条件付き）。本番正本との照合未実施。2号防波堤の一般開放は断定しない。夜釣り、駐車時間、動画未確認。",
+      "integrated_into_mfl": false
     }
   ]
 }
