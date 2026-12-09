@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 106,
+  "unique_confirmed_articles_in_this_ledger": 113,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -968,6 +968,69 @@
       "place_id": "tateyama-hojo-beach",
       "checked_on": "2026-12-08",
       "status": "retrieved_text_reviewed"
+    },
+    {
+      "url": "https://tokyoinnerbayfishing.net/chiba-ken/%E9%A4%A8%E5%B1%B1%E5%B8%82%E3%81%AE%E9%87%A3%E3%82%8A%E5%A0%B4/%E9%A4%A8%E5%B1%B1%E5%A4%95%E6%97%A5%E6%A1%9F%E6%A9%8B/",
+      "title": "東京湾奥釣り場探検隊・館山夕日桟橋",
+      "place_id": "tateyama-yuhi-pier",
+      "checked_on": "2026-12-09",
+      "source_type": "private",
+      "status": "read",
+      "note": "2025年記事。現行ルールは市公式優先"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/minato/page100352.html",
+      "title": "館山市・館山夕日桟橋で釣りを楽しむ皆様へ",
+      "place_id": "tateyama-yuhi-pier",
+      "checked_on": "2026-12-09",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026-11-13更新。条件付き釣り可、下投げ、竿2本、禁止区域"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/minato/page100023.html",
+      "title": "館山市・館山夕日桟橋について",
+      "place_id": "tateyama-yuhi-pier",
+      "checked_on": "2026-12-09",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026-12-01更新、規制予定なし、着岸情報あり"
+    },
+    {
+      "url": "https://www.pa.ktr.mlit.go.jp/chiba/fishing/index.html",
+      "title": "千葉港湾事務所・釣り文化振興モデル港",
+      "place_id": "tateyama-yuhi-pier",
+      "checked_on": "2026-12-09",
+      "source_type": "official",
+      "status": "read",
+      "note": "県管理、2024-08-07指定、近隣駐車場と公衆トイレ。2号防波堤は検討段階"
+    },
+    {
+      "url": "https://tsuriasobi.net/fishing-spots/spot008/",
+      "title": "釣りあそびジャーナル・館山夕日桟橋",
+      "place_id": "tateyama-yuhi-pier",
+      "checked_on": "2026-12-09",
+      "source_type": "private",
+      "status": "read",
+      "note": "新井海岸駐車場利用、常時開放・無料、手すり・浮環、寄港時等閉鎖、魚種"
+    },
+    {
+      "url": "https://tateyamacity.com/archives/33011",
+      "title": "館山市観光協会・桟橋工事のお知らせ",
+      "place_id": "tateyama-yuhi-pier",
+      "checked_on": "2026-12-09",
+      "source_type": "tourism",
+      "status": "read",
+      "note": "2026-03-03〜21の過去閉鎖"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1044",
+      "title": "釣りポータルJAPAN・館山夕日桟橋",
+      "place_id": "tateyama-yuhi-pier",
+      "checked_on": "2026-12-09",
+      "source_type": "private",
+      "status": "read",
+      "note": "魚種情報、旧釣法情報混在。市公式優先"
     }
   ]
 }
