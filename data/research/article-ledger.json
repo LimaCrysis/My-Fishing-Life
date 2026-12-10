@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 113,
+  "unique_confirmed_articles_in_this_ledger": 120,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1031,6 +1031,69 @@
       "source_type": "private",
       "status": "read",
       "note": "魚種情報、旧釣法情報混在。市公式優先"
+    },
+    {
+      "url": "https://tokyoinnerbayfishing.net/chiba-ken/%E9%A4%A8%E5%B1%B1%E5%B8%82%E3%81%AE%E9%87%A3%E3%82%8A%E5%A0%B4/%E6%B2%96%E3%83%8E%E5%B3%B6%E8%AD%B7%E5%B2%B8%EF%BC%86%E6%B2%96%E3%81%AE%E5%B3%B6/",
+      "title": "東京湾奥釣り場探検隊・沖ノ島護岸＆沖の島",
+      "place_id": "tateyama-okinoshima-gogan",
+      "checked_on": "2026-12-10",
+      "source_type": "private",
+      "status": "read",
+      "note": "護岸の投げ・ルアー・魚種紹介。横付け可能範囲は公式未確認"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/tosikeikaku/page000206.html",
+      "title": "館山市・沖ノ島公園",
+      "place_id": "tateyama-okinoshima-gogan",
+      "checked_on": "2026-12-10",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026-09-01更新、島内トイレなし、進入路仮設トイレ、火気厳禁"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/kankominato/page100104.html",
+      "title": "館山市・沖ノ島へのアクセス",
+      "place_id": "tateyama-okinoshima-gogan",
+      "checked_on": "2026-12-10",
+      "source_type": "official",
+      "status": "read",
+      "note": "夏季土日満車・渋滞、2019年更新"
+    },
+    {
+      "url": "https://umikan.jp/nature/top",
+      "title": "海辺の鑑定団・沖ノ島",
+      "place_id": "tateyama-okinoshima-gogan",
+      "checked_on": "2026-12-10",
+      "source_type": "private",
+      "status": "read",
+      "note": "市協力金業務受託団体の旧案内。海水浴期外の釣り可、島内投げ可と記載。島内トイレ記載は現行市公式と矛盾"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10426.html",
+      "title": "千葉県公式観光・沖ノ島公園",
+      "place_id": "tateyama-okinoshima-gogan",
+      "checked_on": "2026-12-10",
+      "source_type": "official",
+      "status": "read",
+      "note": "無料400台、協力金、トイレあり"
+    },
+    {
+      "url": "https://tsuriba.info/spot/244",
+      "title": "海の釣り場情報・沖ノ島公園護岸",
+      "place_id": "tateyama-okinoshima-gogan",
+      "checked_on": "2026-12-10",
+      "source_type": "private",
+      "status": "read",
+      "note": "護岸魚種、岩礁根掛かり、ハゼ魚種一覧のみ"
+    },
+    {
+      "url": "https://fishcast.jp/spots/okinoshima-gogan/anago",
+      "title": "FishCast・沖ノ島護岸",
+      "place_id": "tateyama-okinoshima-gogan",
+      "checked_on": "2026-12-10",
+      "source_type": "private",
+      "status": "read",
+      "note": "自衛隊堤防立入禁止との民間報告、公式原文未確認"
     }
   ]
 }
