@@ -2064,6 +2064,92 @@
       ],
       "notes": "新規登録候補（条件付き）。本番正本との照合未実施。2号防波堤の一般開放は断定しない。夜釣り、駐車時間、動画未確認。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-okinoshima-gogan",
+      "name": "沖ノ島護岸（一般護岸のみ）",
+      "region": "千葉県館山市富士見",
+      "status": "hold",
+      "review_state": "priority_permission_boundary_and_parking_hours_pending",
+      "verified_on": "2026-12-10",
+      "findings": {
+        "fishing_permission": "市協力金業務受託団体の旧案内で海水浴期外の釣り可。護岸の管理者・許可境界は公式未確認",
+        "parking": "市・県公式で無料約400台、環境保全協力金。横付け可能範囲未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "市公式2026-09-01更新、進入路側仮設トイレ、島内なし。利用時間未確認",
+        "fence": null,
+        "safety": "一般護岸のみ。岩礁混在、転落注意。島内磯・自衛隊堤防は対象外",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介あり。護岸の公式許可未確認",
+        "fish_species": [
+          "シロギス",
+          "メゴチ",
+          "ヒラメ",
+          "マゴチ",
+          "カサゴ",
+          "クロダイ",
+          "メジナ",
+          "ソウダガツオ",
+          "ワラサ",
+          "サワラ"
+        ],
+        "haze_suitability": "民間魚種一覧にハゼ、マハゼ実釣未確認",
+        "field_video": null,
+        "construction_restrictions": "現行工事未確認。2026年海水浴期大型車進入禁止は終了。自衛隊堤防立入禁止は民間報告、公式未確認。公園火気厳禁"
+      },
+      "sources": [
+        {
+          "name": "東京湾奥釣り場探検隊・沖ノ島護岸＆沖の島",
+          "url": "https://tokyoinnerbayfishing.net/chiba-ken/%E9%A4%A8%E5%B1%B1%E5%B8%82%E3%81%AE%E9%87%A3%E3%82%8A%E5%A0%B4/%E6%B2%96%E3%83%8E%E5%B3%B6%E8%AD%B7%E5%B2%B8%EF%BC%86%E6%B2%96%E3%81%AE%E5%B3%B6/",
+          "type": "private",
+          "note": "護岸の投げ・ルアー・魚種紹介。横付け可能範囲は公式未確認"
+        },
+        {
+          "name": "館山市・沖ノ島公園",
+          "url": "https://www.city.tateyama.chiba.jp/tosikeikaku/page000206.html",
+          "type": "official",
+          "note": "2026-09-01更新、島内トイレなし、進入路仮設トイレ、火気厳禁"
+        },
+        {
+          "name": "館山市内の海水浴場",
+          "url": "https://www.city.tateyama.chiba.jp/shoukan/page000033.html",
+          "type": "official",
+          "note": "無料約400台、協力金、2026年7/18〜8/23大型車進入禁止、津波避難地図リンク"
+        },
+        {
+          "name": "館山市・沖ノ島へのアクセス",
+          "url": "https://www.city.tateyama.chiba.jp/kankominato/page100104.html",
+          "type": "official",
+          "note": "夏季土日満車・渋滞、2019年更新"
+        },
+        {
+          "name": "海辺の鑑定団・沖ノ島",
+          "url": "https://umikan.jp/nature/top",
+          "type": "private",
+          "note": "市協力金業務受託団体の旧案内。海水浴期外の釣り可、島内投げ可と記載。島内トイレ記載は現行市公式と矛盾"
+        },
+        {
+          "name": "千葉県公式観光・沖ノ島公園",
+          "url": "https://maruchiba.jp/spot/detail_10426.html",
+          "type": "official",
+          "note": "無料400台、協力金、トイレあり"
+        },
+        {
+          "name": "海の釣り場情報・沖ノ島公園護岸",
+          "url": "https://tsuriba.info/spot/244",
+          "type": "private",
+          "note": "護岸魚種、岩礁根掛かり、ハゼ魚種一覧のみ"
+        },
+        {
+          "name": "FishCast・沖ノ島護岸",
+          "url": "https://fishcast.jp/spots/okinoshima-gogan/anago",
+          "type": "private",
+          "note": "自衛隊堤防立入禁止との民間報告、公式原文未確認"
+        }
+      ],
+      "notes": "島内磯は低優先・別扱い。海水浴期の釣り不可は受託団体旧案内で区域詳細未確認。市公式の最新トイレ情報優先。MFL正本照合未実施。",
+      "integrated_into_mfl": false
     }
   ]
 }
