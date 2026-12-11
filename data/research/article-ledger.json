@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 120,
+  "unique_confirmed_articles_in_this_ledger": 126,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1094,6 +1094,60 @@
       "source_type": "private",
       "status": "read",
       "note": "自衛隊堤防立入禁止との民間報告、公式原文未確認"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10981.html",
+      "title": "千葉県公式観光・波左間海岸公衆トイレ",
+      "place_id": "tateyama-hasama-beach",
+      "checked_on": "2026-12-11",
+      "source_type": "official",
+      "status": "read",
+      "note": "市管理、波左間548-6、24時間通年、多目的あり"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10686.html",
+      "title": "千葉県公式観光・波左間海水浴場",
+      "place_id": "tateyama-hasama-beach",
+      "checked_on": "2026-12-11",
+      "source_type": "official",
+      "status": "read",
+      "note": "250台、1000円/日、季節外監視員なし。市の台数と相違"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/kouwan/kikaku/documents/1-1-2tokusei-r7.pdf#page=49",
+      "title": "千葉県・海岸の現況特性",
+      "place_id": "tateyama-hasama-beach",
+      "checked_on": "2026-12-11",
+      "source_type": "official",
+      "status": "read",
+      "note": "波左間公衆トイレのバリアフリー設備、専用駐車スペース1台。令和5年9月資料に基づく"
+    },
+    {
+      "url": "https://bonjourphoto.yokohama/hazama-beach.html",
+      "title": "波左間海水浴場の釣り場",
+      "place_id": "tateyama-hasama-beach",
+      "checked_on": "2026-12-11",
+      "source_type": "private",
+      "status": "read",
+      "note": "砂浜の魚種・ちょい投げ・ルアー紹介、夏季制限。漁港情報は別扱い"
+    },
+    {
+      "url": "https://tsuriba.info/spot/250",
+      "title": "海の釣り場情報・波左間堤防",
+      "place_id": "tateyama-hasama-port",
+      "checked_on": "2026-12-11",
+      "source_type": "private",
+      "status": "read",
+      "note": "2025-09-30更新、現地釣り禁止追記。旧情報の夜間閉鎖・先端禁止と区別"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1053",
+      "title": "釣りポータルJAPAN・波左間港",
+      "place_id": "tateyama-hasama-port",
+      "checked_on": "2026-12-11",
+      "source_type": "private",
+      "status": "read",
+      "note": "一部立入禁止、夜間閉鎖、撒き餌禁止との紹介。全面釣り禁止報告と不一致"
     }
   ]
 }
