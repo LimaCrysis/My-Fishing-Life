@@ -2150,6 +2150,114 @@
       ],
       "notes": "島内磯は低優先・別扱い。海水浴期の釣り不可は受託団体旧案内で区域詳細未確認。市公式の最新トイレ情報優先。MFL正本照合未実施。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-hasama-beach",
+      "name": "波左間海岸（砂浜のみ）",
+      "region": "千葉県館山市波左間",
+      "status": "hold",
+      "review_state": "priority_permission_and_private_parking_pending",
+      "verified_on": "2026-12-11",
+      "findings": {
+        "fishing_permission": "砂浜の民間紹介あり、公式の釣り許可・区域未確認",
+        "parking": "民間有料1000円/日、市約300台・県250台で相違",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "市管理、波左間548-6、24時間通年、多目的あり",
+        "fence": null,
+        "safety": "遠浅砂浜、季節外監視員なし。漁港・岩礁除外。津波避難地図リンクあり",
+        "night_fishing_permission": null,
+        "casting_permission": "民間ちょい投げ・ルアー紹介、公式未確認",
+        "fish_species": [
+          "シロギス",
+          "マゴチ",
+          "ヒラメ",
+          "カレイ",
+          "ホウボウ"
+        ],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": "現行工事未確認。夏季遊泳区域の釣り制限は民間情報、公式原文未確認"
+      },
+      "sources": [
+        {
+          "name": "館山市内の海水浴場",
+          "url": "https://www.city.tateyama.chiba.jp/shoukan/page000033.html",
+          "type": "official",
+          "note": "民間駐車場約300台、1000円/日、公衆トイレ、2026年海水浴終了8/23、避難地図リンク"
+        },
+        {
+          "name": "千葉県公式観光・波左間海岸公衆トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10981.html",
+          "type": "official",
+          "note": "市管理、波左間548-6、24時間通年、多目的あり"
+        },
+        {
+          "name": "千葉県公式観光・波左間海水浴場",
+          "url": "https://maruchiba.jp/spot/detail_10686.html",
+          "type": "official",
+          "note": "250台、1000円/日、季節外監視員なし。市の台数と相違"
+        },
+        {
+          "name": "千葉県・海岸の現況特性",
+          "url": "https://www.pref.chiba.lg.jp/kouwan/kikaku/documents/1-1-2tokusei-r7.pdf#page=49",
+          "type": "official",
+          "note": "波左間公衆トイレのバリアフリー設備、専用駐車スペース1台。令和5年9月資料に基づく"
+        },
+        {
+          "name": "波左間海水浴場の釣り場",
+          "url": "https://bonjourphoto.yokohama/hazama-beach.html",
+          "type": "private",
+          "note": "砂浜の魚種・ちょい投げ・ルアー紹介、夏季制限。漁港情報は別扱い"
+        }
+      ],
+      "notes": "釣行目的・季節外の民間駐車場利用条件未確認。MFL正本照合未実施。",
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-hasama-port",
+      "name": "波左間漁港・堤防",
+      "region": "千葉県館山市波左間",
+      "status": "hold",
+      "review_state": "low_priority_reported_fishing_ban",
+      "verified_on": "2026-12-11",
+      "findings": {
+        "fishing_permission": "民間2025-09-30更新に現地釣り禁止追記、別民間資料は一部立入禁止。管理者原文未確認",
+        "parking": null,
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": null,
+        "fence": "民間情報で夜間閉鎖フェンス",
+        "safety": "船舶・ダイバーとの干渉、先端立入禁止報告",
+        "night_fishing_permission": "夜間閉鎖との民間情報",
+        "casting_permission": null,
+        "fish_species": [],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": "現行工事未確認"
+      },
+      "sources": [
+        {
+          "name": "波左間海水浴場の釣り場",
+          "url": "https://bonjourphoto.yokohama/hazama-beach.html",
+          "type": "private",
+          "note": "砂浜の魚種・ちょい投げ・ルアー紹介、夏季制限。漁港情報は別扱い"
+        },
+        {
+          "name": "海の釣り場情報・波左間堤防",
+          "url": "https://tsuriba.info/spot/250",
+          "type": "private",
+          "note": "2025-09-30更新、現地釣り禁止追記。旧情報の夜間閉鎖・先端禁止と区別"
+        },
+        {
+          "name": "釣りポータルJAPAN・波左間港",
+          "url": "https://www.turi-portal.com/teibo/1053",
+          "type": "private",
+          "note": "一部立入禁止、夜間閉鎖、撒き餌禁止との紹介。全面釣り禁止報告と不一致"
+        }
+      ],
+      "notes": "採用対象外扱いの低優先HOLD。公式確認まで案内しない。MFL正本照合未実施。",
+      "integrated_into_mfl": false
     }
   ]
 }
