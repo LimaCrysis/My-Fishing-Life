@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 126,
+  "unique_confirmed_articles_in_this_ledger": 136,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1148,6 +1148,96 @@
       "source_type": "private",
       "status": "read",
       "note": "一部立入禁止、夜間閉鎖、撒き餌禁止との紹介。全面釣り禁止報告と不一致"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_11834.html",
+      "title": "坂田海岸公衆トイレ",
+      "place_id": "tateyama-banda-beach",
+      "checked_on": "2026-12-12",
+      "source_type": "official",
+      "status": "read",
+      "note": "市管理、24時間通年、坂田352-2地先"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10978.html",
+      "title": "洲崎公衆トイレ",
+      "place_id": "tateyama-sunosaki-port",
+      "checked_on": "2026-12-12",
+      "source_type": "official",
+      "status": "read",
+      "note": "市管理、24時間通年、多目的あり、洲崎861-1・861-3"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/files/300384301.pdf#page=1",
+      "title": "館山市・令和5年3月市長への手紙",
+      "place_id": "tateyama-banda-port",
+      "checked_on": "2026-12-12",
+      "source_type": "official",
+      "status": "read",
+      "note": "2023年3月回答、市営8漁港で釣り自粛要請。現行の法的禁止・解除状況は未確認"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/nousuisan/page100324.html",
+      "title": "館山市・市内漁港一覧",
+      "place_id": "tateyama-banda-port",
+      "checked_on": "2026-12-12",
+      "source_type": "official",
+      "status": "read",
+      "note": "市営8漁港の名称確認"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/nousuisan/page100521.html",
+      "title": "館山市・撮影等の一時利用",
+      "place_id": "tateyama-banda-port",
+      "checked_on": "2026-12-12",
+      "source_type": "official",
+      "status": "read",
+      "note": "管理区域と漁政係連絡先、釣り許可ではない"
+    },
+    {
+      "url": "https://tozanguchinavi.com/trailhead/trailhead-6333",
+      "title": "登山口ナビ・坂田海岸駐車場",
+      "place_id": "tateyama-banda-beach",
+      "checked_on": "2026-12-12",
+      "source_type": "private",
+      "status": "read",
+      "note": "2025年10月時点ロープで駐車不可、旧25台無料情報を採用しない"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1054",
+      "title": "釣りポータル・坂田漁港",
+      "place_id": "tateyama-banda-port",
+      "checked_on": "2026-12-12",
+      "source_type": "private",
+      "status": "read",
+      "note": "駐車場なし、禁止情報なしは許可ではない、アジ・イワシ"
+    },
+    {
+      "url": "https://tsuriba.info/spot/251",
+      "title": "海の釣り場情報・坂田堤防",
+      "place_id": "tateyama-banda-beach",
+      "checked_on": "2026-12-12",
+      "source_type": "private",
+      "status": "read",
+      "note": "旧無料駐車情報と矛盾、テトラ・サーフ・堤防混在"
+    },
+    {
+      "url": "https://tsuriba.info/spot/253",
+      "title": "海の釣り場情報・洲崎北港",
+      "place_id": "tateyama-sunosaki-port",
+      "checked_on": "2026-12-12",
+      "source_type": "private",
+      "status": "read",
+      "note": "2025-09-30更新、右堤防立入禁止、駐車不明、狭い足場"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/sunosaki-west-port.html",
+      "title": "洲崎西港の釣り場",
+      "place_id": "tateyama-sunosaki-port",
+      "checked_on": "2026-12-12",
+      "source_type": "private",
+      "status": "read",
+      "note": "右堤防立入禁止、港内空地は専用駐車場ではない。北港との同一性未確定"
     }
   ]
 }
