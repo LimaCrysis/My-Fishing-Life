@@ -2444,6 +2444,93 @@
       ],
       "notes": "北港・西港・栄の浦の対応関係は未確定のため個別釣り場として登録しない。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-heisaura-beach",
+      "name": "平砂浦海岸（砂浜のみ）",
+      "region": "千葉県館山市",
+      "status": "hold",
+      "review_state": "parking_and_safety_unresolved",
+      "verified_on": "2026-12-13",
+      "findings": {
+        "fishing_permission": "県一般原則あり、個別管理区域・規制未確認",
+        "parking": "旧南房パラダイス利用停止・登録取消、代替民間駐車場の釣行利用条件未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "平砂浦公衆トイレ（布沼1209-149）24時間通年、市管理、多目的あり。旧道の駅トイレとは別",
+        "fence": null,
+        "safety": "市公式遊泳危険箇所、過去水難事故、離岸流・高波・サーファーとの干渉。立ち込み推奨しない",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介あり、公式個別条件未確認",
+        "fish_species": [
+          "シロギス",
+          "ヒラメ",
+          "マゴチ",
+          "スズキ",
+          "ホウボウ"
+        ],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "平砂浦公衆トイレ",
+          "url": "https://maruchiba.jp/spot/detail_11864.html",
+          "type": "official",
+          "note": "館山市管理、布沼1209-149、24時間通年、多目的あり。釣り人気の紹介は個別許可ではない"
+        },
+        {
+          "name": "館山市・遊泳危険箇所",
+          "url": "https://www.city.tateyama.chiba.jp/kankominato/page000001_00046.html",
+          "type": "official",
+          "note": "2026-07-13更新、平砂浦・布良・沖ノ島北西側を遊泳危険箇所とし過去水難事故を記載"
+        },
+        {
+          "name": "館山市・南房パラダイス登録取消",
+          "url": "https://www.city.tateyama.chiba.jp/shoukan/page100128.html",
+          "type": "official",
+          "note": "2025-04-01利用停止、2025-06-13道の駅登録取消"
+        },
+        {
+          "name": "アロハガーデンたてやま公式",
+          "url": "https://www.aloha-garden-t.com/",
+          "type": "operator",
+          "note": "2025-03-31閉園"
+        },
+        {
+          "name": "旧駐車場閉鎖現地報告",
+          "url": "https://jpsurf.hatenablog.com/entry/2025/06/28/091846",
+          "type": "private",
+          "note": "2025-06-27現地でロープ閉鎖・トイレ利用不可と報告。現行再開未確認"
+        },
+        {
+          "name": "海の釣り場情報・平砂浦",
+          "url": "https://tsuriba.info/spot/257",
+          "type": "private",
+          "note": "魚種・投げ釣り・高波離岸流注意。旧駐車場情報は採用しない"
+        },
+        {
+          "name": "釣り広場・平砂浦",
+          "url": "https://chiba.turihiroba.com/turiba/tibaheisaura.html",
+          "type": "private",
+          "note": "旧道の駅駐車1000円の記載は現行案内に不採用"
+        },
+        {
+          "name": "安房土木事務所・海岸使用",
+          "url": "https://www.pref.chiba.lg.jp/cs-awa/kaigan/kaigan-siyou.html",
+          "type": "official",
+          "note": "自由使用原則、管理課0470-22-4342。個別区域未確認"
+        },
+        {
+          "name": "千葉県・海岸利用",
+          "url": "https://www.pref.chiba.lg.jp/kakan/kaigan/kaigannriyou.html",
+          "type": "official",
+          "note": "県管理海岸（港湾漁港除外）の釣り自由使用原則、車両乗入れ制限"
+        }
+      ],
+      "notes": "旧駐車場の案内を除外。砂浜のみ、港湾・岩場・河口は別評価。",
+      "integrated_into_mfl": false
     }
   ]
 }
