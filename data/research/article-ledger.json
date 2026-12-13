@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 136,
+  "unique_confirmed_articles_in_this_ledger": 144,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1238,6 +1238,78 @@
       "source_type": "private",
       "status": "read",
       "note": "右堤防立入禁止、港内空地は専用駐車場ではない。北港との同一性未確定"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_11864.html",
+      "title": "平砂浦公衆トイレ",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "official",
+      "status": "read",
+      "note": "館山市管理、布沼1209-149、24時間通年、多目的あり。釣り人気の紹介は個別許可ではない"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/kankominato/page000001_00046.html",
+      "title": "館山市・遊泳危険箇所",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026-07-13更新、平砂浦・布良・沖ノ島北西側を遊泳危険箇所とし過去水難事故を記載"
+    },
+    {
+      "url": "https://www.city.tateyama.chiba.jp/shoukan/page100128.html",
+      "title": "館山市・南房パラダイス登録取消",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "official",
+      "status": "read",
+      "note": "2025-04-01利用停止、2025-06-13道の駅登録取消"
+    },
+    {
+      "url": "https://www.aloha-garden-t.com/",
+      "title": "アロハガーデンたてやま公式",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "operator",
+      "status": "read",
+      "note": "2025-03-31閉園"
+    },
+    {
+      "url": "https://jpsurf.hatenablog.com/entry/2025/06/28/091846",
+      "title": "旧駐車場閉鎖現地報告",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "private",
+      "status": "read",
+      "note": "2025-06-27現地でロープ閉鎖・トイレ利用不可と報告。現行再開未確認"
+    },
+    {
+      "url": "https://tsuriba.info/spot/257",
+      "title": "海の釣り場情報・平砂浦",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "private",
+      "status": "read",
+      "note": "魚種・投げ釣り・高波離岸流注意。旧駐車場情報は採用しない"
+    },
+    {
+      "url": "https://chiba.turihiroba.com/turiba/tibaheisaura.html",
+      "title": "釣り広場・平砂浦",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "private",
+      "status": "read",
+      "note": "旧道の駅駐車1000円の記載は現行案内に不採用"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/cs-awa/kaigan/kaigan-siyou.html",
+      "title": "安房土木事務所・海岸使用",
+      "place_id": "tateyama-heisaura-beach",
+      "checked_on": "2026-12-13",
+      "source_type": "official",
+      "status": "read",
+      "note": "自由使用原則、管理課0470-22-4342。個別区域未確認"
     }
   ]
 }
