@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 144,
+  "unique_confirmed_articles_in_this_ledger": 153,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1310,6 +1310,87 @@
       "source_type": "official",
       "status": "read",
       "note": "自由使用原則、管理課0470-22-4342。個別区域未確認"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_11780.html",
+      "title": "相浜海岸公衆トイレ",
+      "place_id": "tateyama-aihama-beach",
+      "checked_on": "2026-12-15",
+      "source_type": "official",
+      "status": "read",
+      "note": "市管理、相浜170-6、24時間通年、多目的あり、釣り来訪者にも利用案内"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/aihama-beach.html",
+      "title": "相浜海岸の釣り場",
+      "place_id": "tateyama-aihama-beach",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "砂浜のシロギス・マゴチ・ヒラメ、旧海水浴場の現行営業を示す資料ではない"
+    },
+    {
+      "url": "https://bonjourphoto.yokohama/hurabeach.html",
+      "title": "布良海岸・漁港の釣り場",
+      "place_id": "tateyama-mera-beach",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "砂浜投げ釣り、駐車スペース報告、漁港制限・相浜漁港釣り禁止報告。トイレ記述は要照合"
+    },
+    {
+      "url": "https://www.gurutto-chiba.co.jp/spot/mera-beach",
+      "title": "ぐるっと千葉・布良海岸",
+      "place_id": "tateyama-mera-beach",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料約20台との紹介、波が高い。駐車管理者未確認"
+    },
+    {
+      "url": "https://tsuriba.info/spot/258",
+      "title": "海の釣り場情報・相浜港",
+      "place_id": "tateyama-aihama-port",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "2025-09-30更新、魚種・夜釣り・無料駐車紹介。許可根拠ではない"
+    },
+    {
+      "url": "https://chiba.turihiroba.com/turiba/tibaainohamakou.html",
+      "title": "釣り広場・相浜港",
+      "place_id": "tateyama-aihama-port",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "南波止立入禁止、2017年空中写真"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/aihama-port.html",
+      "title": "相浜港の釣り場",
+      "place_id": "tateyama-aihama-port",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "南堤防先端立入禁止、港内駐車紹介。別記事の全面禁止報告と矛盾"
+    },
+    {
+      "url": "https://tsuriba.info/spot/259",
+      "title": "海の釣り場情報・布良港",
+      "place_id": "tateyama-mera-port",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "トイレなし、無料駐車紹介、テトラ混在"
+    },
+    {
+      "url": "https://tsurerun.com/rules/chiba",
+      "title": "つれるん・千葉規制一覧",
+      "place_id": "tateyama-aihama-port",
+      "checked_on": "2026-12-15",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026年11月確認との記載、両港の立入制限。相浜の可否記述が同一ページ内でも矛盾"
     }
   ]
 }
