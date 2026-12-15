@@ -2531,6 +2531,232 @@
       ],
       "notes": "旧駐車場の案内を除外。砂浜のみ、港湾・岩場・河口は別評価。",
       "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-aihama-beach",
+      "name": "相浜海岸（砂浜のみ）",
+      "region": "千葉県館山市",
+      "status": "hold",
+      "review_state": "parking_and_permission_unresolved",
+      "verified_on": "2026-12-15",
+      "findings": {
+        "fishing_permission": "県公式観光は釣り来訪者にもトイレ案内、海岸個別許可ではない",
+        "parking": "合法的な釣行用駐車場・料金未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "相浜170-6、市管理、24時間通年、多目的あり",
+        "fence": null,
+        "safety": "砂浜、波浪注意、旧海水浴場閉鎖",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介のみ",
+        "fish_species": [
+          "シロギス",
+          "マゴチ",
+          "ヒラメ"
+        ],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "相浜海岸公衆トイレ",
+          "url": "https://maruchiba.jp/spot/detail_11780.html",
+          "type": "official",
+          "note": "市管理、相浜170-6、24時間通年、多目的あり、釣り来訪者にも利用案内"
+        },
+        {
+          "name": "館山市公共施設個別施設計画",
+          "url": "https://www.city.tateyama.chiba.jp/files/300398369.pdf#page=12",
+          "type": "official",
+          "note": "相浜海水浴場閉鎖後もトイレ維持保全、布良海岸公衆トイレは令和5年度解体"
+        },
+        {
+          "name": "相浜海岸の釣り場",
+          "url": "https://www.bonjourphoto.yokohama/aihama-beach.html",
+          "type": "private",
+          "note": "砂浜のシロギス・マゴチ・ヒラメ、旧海水浴場の現行営業を示す資料ではない"
+        }
+      ],
+      "notes": "公式の個別釣り許可・駐車条件未確定。MFL案内対象外。",
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-mera-beach",
+      "name": "布良海岸（砂浜のみ）",
+      "region": "千葉県館山市",
+      "status": "hold",
+      "review_state": "low_priority_safety_and_facilities",
+      "verified_on": "2026-12-15",
+      "findings": {
+        "fishing_permission": "民間紹介のみ、公式個別許可未確認",
+        "parking": "民間無料約20台との紹介、管理者・利用条件未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "旧布良海岸公衆トイレは令和5年度解体、市公式。代替未確認",
+        "fence": null,
+        "safety": "市公式遊泳危険箇所、急な深み・速い流れ・過去水難事故。立ち込み非推奨",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介のみ",
+        "fish_species": [
+          "シロギス"
+        ],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "館山市公共施設個別施設計画",
+          "url": "https://www.city.tateyama.chiba.jp/files/300398369.pdf#page=12",
+          "type": "official",
+          "note": "相浜海水浴場閉鎖後もトイレ維持保全、布良海岸公衆トイレは令和5年度解体"
+        },
+        {
+          "name": "布良海岸・漁港の釣り場",
+          "url": "https://bonjourphoto.yokohama/hurabeach.html",
+          "type": "private",
+          "note": "砂浜投げ釣り、駐車スペース報告、漁港制限・相浜漁港釣り禁止報告。トイレ記述は要照合"
+        },
+        {
+          "name": "ぐるっと千葉・布良海岸",
+          "url": "https://www.gurutto-chiba.co.jp/spot/mera-beach",
+          "type": "private",
+          "note": "無料約20台との紹介、波が高い。駐車管理者未確認"
+        },
+        {
+          "name": "館山市・遊泳危険箇所",
+          "url": "https://www.city.tateyama.chiba.jp/kankominato/page000001_00046.html",
+          "type": "official",
+          "note": "2026-07-13更新、布良海岸は遊泳危険、過去水難事故"
+        }
+      ],
+      "notes": "公式の個別釣り許可・駐車条件未確定。MFL案内対象外。",
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-aihama-port",
+      "name": "相浜漁港",
+      "region": "千葉県館山市",
+      "status": "hold",
+      "review_state": "low_priority_conflicting_restrictions",
+      "verified_on": "2026-12-15",
+      "findings": {
+        "fishing_permission": "民間で全面禁止報告と一部可能報告が矛盾、管理者公式未確認",
+        "parking": "民間無料・港内駐車報告、許可未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "近隣相浜海岸公衆トイレは公式確認、港専用は未確認",
+        "fence": "南波止立入禁止との民間報告",
+        "safety": "漁業作業区域、立入制限、テトラは対象外",
+        "night_fishing_permission": "民間紹介のみ、許可未確認",
+        "casting_permission": "民間紹介のみ、案内しない",
+        "fish_species": [
+          "アジ",
+          "クロダイ",
+          "シロギス",
+          "メバル"
+        ],
+        "haze_suitability": "魚種記載のみ、実釣適性未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "相浜海岸公衆トイレ",
+          "url": "https://maruchiba.jp/spot/detail_11780.html",
+          "type": "official",
+          "note": "市管理、相浜170-6、24時間通年、多目的あり、釣り来訪者にも利用案内"
+        },
+        {
+          "name": "布良海岸・漁港の釣り場",
+          "url": "https://bonjourphoto.yokohama/hurabeach.html",
+          "type": "private",
+          "note": "砂浜投げ釣り、駐車スペース報告、漁港制限・相浜漁港釣り禁止報告。トイレ記述は要照合"
+        },
+        {
+          "name": "海の釣り場情報・相浜港",
+          "url": "https://tsuriba.info/spot/258",
+          "type": "private",
+          "note": "2025-09-30更新、魚種・夜釣り・無料駐車紹介。許可根拠ではない"
+        },
+        {
+          "name": "釣り広場・相浜港",
+          "url": "https://chiba.turihiroba.com/turiba/tibaainohamakou.html",
+          "type": "private",
+          "note": "南波止立入禁止、2017年空中写真"
+        },
+        {
+          "name": "相浜港の釣り場",
+          "url": "https://www.bonjourphoto.yokohama/aihama-port.html",
+          "type": "private",
+          "note": "南堤防先端立入禁止、港内駐車紹介。別記事の全面禁止報告と矛盾"
+        },
+        {
+          "name": "つれるん・千葉規制一覧",
+          "url": "https://tsurerun.com/rules/chiba",
+          "type": "private",
+          "note": "2026年11月確認との記載、両港の立入制限。相浜の可否記述が同一ページ内でも矛盾"
+        }
+      ],
+      "notes": "公式の個別釣り許可・駐車条件未確定。MFL案内対象外。",
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "tateyama-mera-port",
+      "name": "布良漁港",
+      "region": "千葉県館山市",
+      "status": "hold",
+      "review_state": "low_priority_access_unresolved",
+      "verified_on": "2026-12-15",
+      "findings": {
+        "fishing_permission": "民間で港内限定可能との報告、管理者公式未確認",
+        "parking": "民間無料報告、合法的釣行利用未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "民間資料間で矛盾、旧海岸トイレ解体済み、代替未確認",
+        "fence": "外側堤防・先端・テトラ立入制限との民間報告",
+        "safety": "漁業作業区域、立入制限、テトラ対象外",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "アジ",
+          "メジナ",
+          "クロダイ",
+          "シロギス"
+        ],
+        "haze_suitability": "魚種記載のみ、実釣適性未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "館山市公共施設個別施設計画",
+          "url": "https://www.city.tateyama.chiba.jp/files/300398369.pdf#page=12",
+          "type": "official",
+          "note": "相浜海水浴場閉鎖後もトイレ維持保全、布良海岸公衆トイレは令和5年度解体"
+        },
+        {
+          "name": "布良海岸・漁港の釣り場",
+          "url": "https://bonjourphoto.yokohama/hurabeach.html",
+          "type": "private",
+          "note": "砂浜投げ釣り、駐車スペース報告、漁港制限・相浜漁港釣り禁止報告。トイレ記述は要照合"
+        },
+        {
+          "name": "海の釣り場情報・布良港",
+          "url": "https://tsuriba.info/spot/259",
+          "type": "private",
+          "note": "トイレなし、無料駐車紹介、テトラ混在"
+        },
+        {
+          "name": "つれるん・千葉規制一覧",
+          "url": "https://tsurerun.com/rules/chiba",
+          "type": "private",
+          "note": "2026年11月確認との記載、両港の立入制限。相浜の可否記述が同一ページ内でも矛盾"
+        }
+      ],
+      "notes": "公式の個別釣り許可・駐車条件未確定。MFL案内対象外。",
+      "integrated_into_mfl": false
     }
   ]
 }
