@@ -2757,6 +2757,115 @@
       ],
       "notes": "公式の個別釣り許可・駐車条件未確定。MFL案内対象外。",
       "integrated_into_mfl": false
+    },
+    {
+      "region": "千葉県南房総市白浜町根本",
+      "status": "hold",
+      "verified_on": "2026-12-16",
+      "integrated_into_mfl": false,
+      "id": "minamiboso-nemoto-beach",
+      "name": "根本海岸（砂浜）",
+      "review_state": "seasonal_parking_unresolved",
+      "findings": {
+        "fishing_permission": "民間紹介のみ、個別公式許可未確認",
+        "parking": "海水浴場400台（県観光）、季節外閉鎖、代替未確認",
+        "parking_hours": null,
+        "parking_year_round": false,
+        "parking_fee": "県観光1000円、条例普通車1100円、実徴収額未確認",
+        "toilets": "入口公衆トイレ民間確認、通年・時間未確認",
+        "fence": null,
+        "safety": "外海の波、岩礁混在、遊泳者との干渉、季節外監視なし",
+        "night_fishing_permission": null,
+        "casting_permission": "民間紹介のみ",
+        "fish_species": [
+          "シロギス",
+          "メゴチ",
+          "ヒラメ",
+          "マゴチ"
+        ],
+        "haze_suitability": "ハゼ系記載のみ、マハゼ実釣未確認",
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "根本海水浴場・県公式観光",
+          "url": "https://maruchiba.jp/spot/detail_10498.html",
+          "type": "official",
+          "note": "400台、季節外閉鎖、海水浴料金1000円、キャンプ料金は条例と相違"
+        },
+        {
+          "name": "根本マリンキャンプ場指定管理者",
+          "url": "https://nemotocamp.com/",
+          "type": "official",
+          "note": "2026年8月16日で両施設の運営終了"
+        },
+        {
+          "name": "南房総市根本マリンキャンプ場条例",
+          "url": "https://www1.g-reiki.net/minamiboso/reiki_honbun/r361RG00000867.html",
+          "type": "official",
+          "note": "別表普通車1100円、日帰り7:30–17:00、中学生以上660円。実徴収額未確認"
+        },
+        {
+          "name": "根本海水浴場現地紹介",
+          "url": "https://www.dai-naka-oha.com/nemoto-beach/",
+          "type": "private",
+          "note": "2026年7月情報、季節外車両入口閉鎖、入口公衆トイレ、通年利用不明"
+        },
+        {
+          "name": "屏風岩・根本海岸の釣り場",
+          "url": "https://www.bonjourphoto.yokohama/minamibousou-nemoto.html",
+          "type": "private",
+          "note": "砂浜のキス・メゴチ・ヒラメ・マゴチ、ハゼ系記載、岩礁混在、公式許可未確認"
+        }
+      ],
+      "notes": "2026年8月16日営業終了。砂浜のみ評価、キャンプ場駐車を通年釣行用としない。条例と観光料金相違。市公式個別ページ取得失敗。"
+    },
+    {
+      "region": "千葉県南房総市白浜町根本",
+      "status": "hold",
+      "verified_on": "2026-12-16",
+      "integrated_into_mfl": false,
+      "id": "minamiboso-nemoto-port",
+      "name": "根本港",
+      "review_state": "low_priority_access_unresolved",
+      "findings": {
+        "fishing_permission": "管理者公式未確認、外側テトラ禁止民間報告",
+        "parking": "無料報告のみ、釣行利用許可未確認",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "港内なしとの民間情報",
+        "fence": null,
+        "safety": "テトラ・漁業作業区域を対象外",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "メジナ",
+          "クロダイ",
+          "アジ",
+          "サバ",
+          "ヒラメ",
+          "スズキ"
+        ],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null
+      },
+      "sources": [
+        {
+          "name": "根本港の釣り場",
+          "url": "https://www.jpcmap.com/fishing/map/chiba/nanbou/nemoto-port",
+          "type": "private",
+          "note": "外側テトラ立入・釣り禁止報告、港内駐車許可未確認"
+        },
+        {
+          "name": "海の釣り場情報・根本港",
+          "url": "https://tsuriba.info/spot/260",
+          "type": "private",
+          "note": "無料駐車報告、トイレなし、魚種情報"
+        }
+      ],
+      "notes": "公式管理区域・規制未確認、案内対象外。"
     }
   ]
 }
