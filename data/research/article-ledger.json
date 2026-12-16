@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 153,
+  "unique_confirmed_articles_in_this_ledger": 160,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1391,6 +1391,69 @@
       "source_type": "private",
       "status": "read",
       "note": "2026年11月確認との記載、両港の立入制限。相浜の可否記述が同一ページ内でも矛盾"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10498.html",
+      "title": "根本海水浴場・県公式観光",
+      "place_id": "minamiboso-nemoto-beach",
+      "checked_on": "2026-12-16",
+      "source_type": "official",
+      "status": "read",
+      "note": "400台、季節外閉鎖、海水浴料金1000円、キャンプ料金は条例と相違"
+    },
+    {
+      "url": "https://nemotocamp.com/",
+      "title": "根本マリンキャンプ場指定管理者",
+      "place_id": "minamiboso-nemoto-beach",
+      "checked_on": "2026-12-16",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026年8月16日で両施設の運営終了"
+    },
+    {
+      "url": "https://www1.g-reiki.net/minamiboso/reiki_honbun/r361RG00000867.html",
+      "title": "南房総市根本マリンキャンプ場条例",
+      "place_id": "minamiboso-nemoto-beach",
+      "checked_on": "2026-12-16",
+      "source_type": "official",
+      "status": "read",
+      "note": "別表普通車1100円、日帰り7:30–17:00、中学生以上660円。実徴収額未確認"
+    },
+    {
+      "url": "https://www.dai-naka-oha.com/nemoto-beach/",
+      "title": "根本海水浴場現地紹介",
+      "place_id": "minamiboso-nemoto-beach",
+      "checked_on": "2026-12-16",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026年7月情報、季節外車両入口閉鎖、入口公衆トイレ、通年利用不明"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/minamibousou-nemoto.html",
+      "title": "屏風岩・根本海岸の釣り場",
+      "place_id": "minamiboso-nemoto-beach",
+      "checked_on": "2026-12-16",
+      "source_type": "private",
+      "status": "read",
+      "note": "砂浜のキス・メゴチ・ヒラメ・マゴチ、ハゼ系記載、岩礁混在、公式許可未確認"
+    },
+    {
+      "url": "https://www.jpcmap.com/fishing/map/chiba/nanbou/nemoto-port",
+      "title": "根本港の釣り場",
+      "place_id": "minamiboso-nemoto-port",
+      "checked_on": "2026-12-16",
+      "source_type": "private",
+      "status": "read",
+      "note": "外側テトラ立入・釣り禁止報告、港内駐車許可未確認"
+    },
+    {
+      "url": "https://tsuriba.info/spot/260",
+      "title": "海の釣り場情報・根本港",
+      "place_id": "minamiboso-nemoto-port",
+      "checked_on": "2026-12-16",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料駐車報告、トイレなし、魚種情報"
     }
   ]
 }
