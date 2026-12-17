@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 160,
+  "unique_confirmed_articles_in_this_ledger": 167,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1454,6 +1454,69 @@
       "source_type": "private",
       "status": "read",
       "note": "無料駐車報告、トイレなし、魚種情報"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/shizen/kouen/shizenkouen/kouenshisetsu-annai/nojimazaki-enchi.html",
+      "title": "白浜野島崎園地、白浜駐車場",
+      "place_id": "minamiboso-nojimazaki-rockshore",
+      "checked_on": "2026-12-17",
+      "source_type": "official",
+      "status": "read",
+      "note": "市管理の園地・駐車場・公衆トイレ"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10408.html",
+      "title": "野島埼灯台・県公式観光",
+      "place_id": "minamiboso-nojimazaki-rockshore",
+      "checked_on": "2026-12-17",
+      "source_type": "official",
+      "status": "read",
+      "note": "近隣市営無料駐車場、灯台営業時間は駐車場時間ではない"
+    },
+    {
+      "url": "https://uosoku.com/home/kanto/chiba/awa/nozimazaki/",
+      "title": "野島崎・魚速報",
+      "place_id": "minamiboso-nojimazaki-rockshore",
+      "checked_on": "2026-12-17",
+      "source_type": "private",
+      "status": "read",
+      "note": "地磯、魚種、規則不明、潮位による帰路水没リスク"
+    },
+    {
+      "url": "https://chiba.turihiroba.com/turiba/tibanojimazaki.html",
+      "title": "野島崎・釣り広場",
+      "place_id": "minamiboso-nojimazaki-rockshore",
+      "checked_on": "2026-12-17",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料駐車場とトイレの写真、干潮時のみ渡れる磯"
+    },
+    {
+      "url": "https://tsurerun.com/spots/nojimazaki",
+      "title": "野島崎・つれるん",
+      "place_id": "minamiboso-nojimazaki-rockshore",
+      "checked_on": "2026-12-17",
+      "source_type": "private",
+      "status": "read",
+      "note": "釣り可能区画未確定、夜釣り不明、外洋高波危険"
+    },
+    {
+      "url": "https://www.city.minamiboso.chiba.jp/0000013411.html",
+      "title": "南房総市 海のルールを守ろう",
+      "place_id": "minamiboso-nojimazaki-rockshore",
+      "checked_on": "2026-12-17",
+      "source_type": "official",
+      "status": "read",
+      "note": "漁業権対象種の採捕制限、旧罰則額は現行県資料優先"
+    },
+    {
+      "url": "https://anglers.jp/areas/3381",
+      "title": "野島崎・アングラーズ",
+      "place_id": "minamiboso-nojimazaki-rockshore",
+      "checked_on": "2026-12-17",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-12-12までの投稿、メジナ・アジ等、許可根拠ではない"
     }
   ]
 }
