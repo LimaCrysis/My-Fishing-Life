@@ -2866,6 +2866,91 @@
         }
       ],
       "notes": "公式管理区域・規制未確認、案内対象外。"
+    },
+    {
+      "id": "minamiboso-nojimazaki-rockshore",
+      "name": "野島崎地磯",
+      "region": "千葉県南房総市白浜町白浜",
+      "status": "hold",
+      "review_state": "low_priority_safety_access_unresolved",
+      "verified_on": "2026-12-17",
+      "integrated_into_mfl": false,
+      "findings": {
+        "fishing_permission": "民間実釣報告あり、個別区域の公式許可未確認",
+        "parking": "市営無料駐車場あり（公式観光）",
+        "parking_hours": null,
+        "parking_year_round": null,
+        "parking_fee": 0,
+        "parking_fishing_use": null,
+        "toilets": "園地公衆トイレあり（県公式）、時間・通年未確認",
+        "fence": null,
+        "footing": "外洋の地磯、遊歩道と釣り座は区別",
+        "safety": "高波・滑落・潮位による孤立リスク。渡礁が必要な場所は案内対象外",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "アジ",
+          "クロダイ",
+          "メジナ",
+          "イシダイ",
+          "ヒラスズキ"
+        ],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "harvest_restrictions": "漁業権対象種の採捕不可。アワビ・ナマコ・シラスウナギは特定水産動植物として区域を問わず採捕禁止（遊漁者）"
+      },
+      "sources": [
+        {
+          "name": "白浜野島崎園地、白浜駐車場",
+          "url": "https://www.pref.chiba.lg.jp/shizen/kouen/shizenkouen/kouenshisetsu-annai/nojimazaki-enchi.html",
+          "type": "official",
+          "note": "市管理の園地・駐車場・公衆トイレ"
+        },
+        {
+          "name": "野島埼灯台・県公式観光",
+          "url": "https://maruchiba.jp/spot/detail_10408.html",
+          "type": "official",
+          "note": "近隣市営無料駐車場、灯台営業時間は駐車場時間ではない"
+        },
+        {
+          "name": "野島崎・魚速報",
+          "url": "https://uosoku.com/home/kanto/chiba/awa/nozimazaki/",
+          "type": "private",
+          "note": "地磯、魚種、規則不明、潮位による帰路水没リスク"
+        },
+        {
+          "name": "野島崎・釣り広場",
+          "url": "https://chiba.turihiroba.com/turiba/tibanojimazaki.html",
+          "type": "private",
+          "note": "無料駐車場とトイレの写真、干潮時のみ渡れる磯"
+        },
+        {
+          "name": "野島崎・つれるん",
+          "url": "https://tsurerun.com/spots/nojimazaki",
+          "type": "private",
+          "note": "釣り可能区画未確定、夜釣り不明、外洋高波危険"
+        },
+        {
+          "name": "南房総市 海のルールを守ろう",
+          "url": "https://www.city.minamiboso.chiba.jp/0000013411.html",
+          "type": "official",
+          "note": "漁業権対象種の採捕制限、旧罰則額は現行県資料優先"
+        },
+        {
+          "name": "千葉県海面における遊漁のルール",
+          "url": "https://www.pref.chiba.lg.jp/suisan/makiesa.html",
+          "type": "official",
+          "note": "漁業権対象種、特定水産動植物の採捕禁止"
+        },
+        {
+          "name": "野島崎・アングラーズ",
+          "url": "https://anglers.jp/areas/3381",
+          "type": "private",
+          "note": "2026-12-12までの投稿、メジナ・アジ等、許可根拠ではない"
+        }
+      ],
+      "notes": "野島公園（過去アーカイブ）とは名称・地域が異なるため別地点として扱う。漁港は含めない。公式の釣り可否・駐車利用条件未確認。"
     }
   ]
 }
