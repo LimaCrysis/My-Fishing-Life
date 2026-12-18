@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 167,
+  "unique_confirmed_articles_in_this_ledger": 177,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1517,6 +1517,96 @@
       "source_type": "private",
       "status": "read",
       "note": "2026-12-12までの投稿、メジナ・アジ等、許可根拠ではない"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/otohama.html",
+      "title": "千葉県 乙浜漁港",
+      "place_id": "minamiboso-otohama-port",
+      "checked_on": "2026-12-18",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026-11-26更新、第4種、県管理"
+    },
+    {
+      "url": "https://uosoku.com/home/kanto/chiba/awa/otohama/",
+      "title": "魚速報 乙浜港",
+      "place_id": "minamiboso-otohama-port",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-10-27更新、車両制限、設備・魚種"
+    },
+    {
+      "url": "https://tsuriba.info/spot/265",
+      "title": "海の釣り場情報 乙浜港",
+      "place_id": "minamiboso-otohama-port",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料駐車・トイレ・ハゼ類記載"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1310",
+      "title": "釣りポータルJAPAN",
+      "place_id": "minamiboso-otohama-port",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "一部立入・釣法規制報告、全面開放情報と矛盾"
+    },
+    {
+      "url": "https://tsuribaannai.com/otohamafishingport/",
+      "title": "釣り場案内人サトシ",
+      "place_id": "minamiboso-otohama-port",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-05-20更新、一部再開報告"
+    },
+    {
+      "url": "https://fishhook-line.com/2026/07/12/%E3%80%90%E4%B9%99%E6%B5%9C%E6%BC%81%E6%B8%AF%E3%80%91%E9%87%A3%E3%82%8A%E7%A6%81%E6%AD%A2%E3%81%8B%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F%E7%8F%BE%E5%9C%B0%E3%82%92%E6%AD%A9%E3%81%84%E3%81%A6/",
+      "title": "現地動画紹介",
+      "place_id": "minamiboso-otohama-port",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-07-12現地看板の説明、映像未検証"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10703.html",
+      "title": "県公式観光 塩浦海水浴場",
+      "place_id": "minamiboso-shioura-beach",
+      "checked_on": "2026-12-18",
+      "source_type": "official",
+      "status": "read",
+      "note": "駐車場あり、入り江、季節外遊泳注意"
+    },
+    {
+      "url": "https://www.dai-naka-oha.com/shioura-beach/",
+      "title": "塩浦海水浴場 現地設備",
+      "place_id": "minamiboso-shioura-beach",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-07-07更新、通年無料駐車・トイレ報告"
+    },
+    {
+      "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2578",
+      "title": "塩浦海水浴場の広場",
+      "place_id": "minamiboso-shioura-beach",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料駐車・トイレ、キャンプ禁止報告"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/sioura-port.html",
+      "title": "塩浦港・海水浴場釣り場",
+      "place_id": "minamiboso-shioura-beach",
+      "checked_on": "2026-12-18",
+      "source_type": "private",
+      "status": "read",
+      "note": "砂浜魚種、漁港と混同しない"
     }
   ]
 }
