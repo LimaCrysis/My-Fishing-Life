@@ -2951,6 +2951,146 @@
         }
       ],
       "notes": "野島公園（過去アーカイブ）とは名称・地域が異なるため別地点として扱う。漁港は含めない。公式の釣り可否・駐車利用条件未確認。"
+    },
+    {
+      "id": "minamiboso-otohama-port",
+      "name": "乙浜漁港",
+      "region": "千葉県南房総市白浜町乙浜",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-18",
+      "integrated_into_mfl": false,
+      "findings": {
+        "fishing_permission": "民間の一部再開報告あり、県公式許可区画未確認",
+        "parking": "民間無料報告、一部車両進入・駐車制限あり",
+        "parking_hours": null,
+        "parking_fee": null,
+        "parking_year_round": null,
+        "toilets": "民間報告あり、時間・通年未確認",
+        "fence": null,
+        "footing": "港内平坦岸壁の民間報告",
+        "safety": "漁業作業優先、外側堤防・制限区域は案内対象外",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "アジ",
+          "サバ",
+          "イワシ",
+          "シロギス",
+          "クロダイ",
+          "メジナ"
+        ],
+        "haze_suitability": "ハゼ類記載のみ、マハゼ実釣未確認",
+        "field_video": "2026-07-12現地動画紹介記事あり、映像未視聴",
+        "construction_restrictions": null,
+        "access_restrictions": "係留船付近釣り禁止、小堤防エギング禁止、外洋側立入禁止との民間報告。公式区画未確認"
+      },
+      "sources": [
+        {
+          "name": "千葉県 乙浜漁港",
+          "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/otohama.html",
+          "type": "official",
+          "note": "2026-11-26更新、第4種、県管理"
+        },
+        {
+          "name": "魚速報 乙浜港",
+          "url": "https://uosoku.com/home/kanto/chiba/awa/otohama/",
+          "type": "private",
+          "note": "2026-10-27更新、車両制限、設備・魚種"
+        },
+        {
+          "name": "海の釣り場情報 乙浜港",
+          "url": "https://tsuriba.info/spot/265",
+          "type": "private",
+          "note": "無料駐車・トイレ・ハゼ類記載"
+        },
+        {
+          "name": "釣りポータルJAPAN",
+          "url": "https://www.turi-portal.com/teibo/1310",
+          "type": "private",
+          "note": "一部立入・釣法規制報告、全面開放情報と矛盾"
+        },
+        {
+          "name": "釣り場案内人サトシ",
+          "url": "https://tsuribaannai.com/otohamafishingport/",
+          "type": "private",
+          "note": "2026-05-20更新、一部再開報告"
+        },
+        {
+          "name": "現地動画紹介",
+          "url": "https://fishhook-line.com/2026/07/12/%E3%80%90%E4%B9%99%E6%B5%9C%E6%BC%81%E6%B8%AF%E3%80%91%E9%87%A3%E3%82%8A%E7%A6%81%E6%AD%A2%E3%81%8B%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%9F%E7%8F%BE%E5%9C%B0%E3%82%92%E6%AD%A9%E3%81%84%E3%81%A6/",
+          "type": "private",
+          "note": "2026-07-12現地看板の説明、映像未検証"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-shioura-beach",
+      "name": "塩浦海岸",
+      "region": "千葉県南房総市白浜町白浜7034地先",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-18",
+      "integrated_into_mfl": false,
+      "findings": {
+        "fishing_permission": "県管理一般海岸の自由使用原則あり、個別区域未確認",
+        "parking": "夏季約50台無料、市移住情報。通年無料は民間報告",
+        "parking_fee": 0,
+        "parking_hours": null,
+        "parking_year_round": null,
+        "toilets": "夏季1か所、通年無料は民間報告",
+        "fence": null,
+        "footing": "砂浜・入り江、岩礁は別扱い",
+        "safety": "遊泳者・公園利用者との接触回避、監視員は季節限定",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": [
+          "シロギス",
+          "フラットフィッシュ（民間紹介）"
+        ],
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "swimming_season": "2026-07-25～08-16、8:30～16:30（遊泳時間であり駐車時間ではない）"
+      },
+      "sources": [
+        {
+          "name": "県公式観光 塩浦海水浴場",
+          "url": "https://maruchiba.jp/spot/detail_10703.html",
+          "type": "official",
+          "note": "駐車場あり、入り江、季節外遊泳注意"
+        },
+        {
+          "name": "南房総市移住定住情報 2026夏",
+          "url": "https://www.minamibosocity-iju.jp/news/5626/",
+          "type": "official",
+          "note": "夏季無料約50台、トイレ1、遊泳期間時間"
+        },
+        {
+          "name": "塩浦海水浴場 現地設備",
+          "url": "https://www.dai-naka-oha.com/shioura-beach/",
+          "type": "private",
+          "note": "2026-07-07更新、通年無料駐車・トイレ報告"
+        },
+        {
+          "name": "塩浦海水浴場の広場",
+          "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2578",
+          "type": "private",
+          "note": "無料駐車・トイレ、キャンプ禁止報告"
+        },
+        {
+          "name": "塩浦港・海水浴場釣り場",
+          "url": "https://www.bonjourphoto.yokohama/sioura-port.html",
+          "type": "private",
+          "note": "砂浜魚種、漁港と混同しない"
+        },
+        {
+          "name": "県管理海岸の利用",
+          "url": "https://www.pref.chiba.lg.jp/kakan/kaigan/kaigannriyou.html",
+          "type": "official",
+          "note": "港湾漁港区域除外の自由使用原則"
+        }
+      ]
     }
   ]
 }
