@@ -3091,6 +3091,173 @@
           "note": "港湾漁港区域除外の自由使用原則"
         }
       ]
+    },
+    {
+      "id": "minamiboso-chikura-port",
+      "name": "千倉漁港",
+      "region": "千葉県南房総市千倉町南朝夷・北朝夷",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-19",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_fee": null,
+        "parking_hours": null,
+        "parking_year_round": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "県管理第3種漁港、公式許可区画未確認。民間の全面開放報告と部分規制報告が混在",
+        "parking": "無料・横付け民間報告、合法利用区画未確認",
+        "toilets": "民間報告あり、時間未確認",
+        "footing": "岸壁・堤防・テトラ、テトラ除外",
+        "safety": "沖堤防・平館東堤防先端立入禁止報告、外側テトラ春夏一部禁止報告、作業船優先",
+        "fish_species": [
+          "アジ",
+          "サバ",
+          "イワシ",
+          "シロギス",
+          "カサゴ",
+          "カマス",
+          "クロダイ",
+          "ハゼ類（民間記載、マハゼ実釣未確認）"
+        ],
+        "casting_report": "ちょい投げ民間報告、航路回避",
+        "night_report": "民間紹介のみ"
+      },
+      "sources": [
+        {
+          "name": "千葉県 千倉漁港",
+          "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/chikura.html",
+          "type": "official",
+          "note": "管理者・第3種、許可区画記載なし"
+        },
+        {
+          "name": "海の釣り場情報 千倉港",
+          "url": "https://tsuriba.info/spot/271",
+          "type": "private",
+          "note": "設備・魚種・季節規制報告"
+        },
+        {
+          "name": "TURN南房総 千倉漁港",
+          "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2288",
+          "type": "private",
+          "note": "2021年、サビキ・ちょい投げ・トイレ報告"
+        },
+        {
+          "name": "FISH ON 車横付け",
+          "url": "https://fish-on-search.jp/feature/tsuriba/chiba/article03/",
+          "type": "private",
+          "note": "古い駐車・設備報告"
+        },
+        {
+          "name": "つれるん 千倉港",
+          "url": "https://tsurerun.com/spots/chikura-port",
+          "type": "private",
+          "note": "2026年11月時点の二次情報、部分規制と全面開放報告混在"
+        },
+        {
+          "name": "つれるん 千葉規制一覧",
+          "url": "https://tsurerun.com/rules/chiba",
+          "type": "private",
+          "note": "部分規制報告、公式許可ではない"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-minamichikura-beach",
+      "name": "南千倉海岸",
+      "region": "千葉県南房総市千倉町南朝夷1193地先",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-19",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_fee": null,
+        "parking_hours": null,
+        "parking_year_round": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "個別区域未確認",
+        "parking": "公式観光にあり、料金・通年・釣行利用未確認",
+        "toilets": "県施設一覧2箇所、市管理計画に水洗公衆トイレ記載、現行時間未確認",
+        "footing": "砂浜約400m",
+        "safety": "サーフィン利用、季節外監視なし、遊泳自粛案内。釣り禁止とは別",
+        "fish_species": []
+      },
+      "sources": [
+        {
+          "name": "県公式観光 南千倉海岸",
+          "url": "https://maruchiba.jp/spot/detail_10662.html",
+          "type": "official",
+          "note": "駐車場・砂浜・季節外遊泳注意"
+        },
+        {
+          "name": "南房総いいとこどり 南千倉海岸",
+          "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=248",
+          "type": "official",
+          "note": "駐車場・トイレ・シャワー"
+        },
+        {
+          "name": "ちばりすネット 南千倉",
+          "url": "https://www.skplaza.pref.chiba.lg.jp/clis-net/plugin/databases/detail/26/81/63275",
+          "type": "official",
+          "note": "2024-11-12更新、トイレ2箇所"
+        },
+        {
+          "name": "南房総市公共施設管理計画",
+          "url": "https://www.city.minamiboso.chiba.jp/cmsfiles/contents/0000007/7902/sougoukanrikeikaku.pdf",
+          "type": "official",
+          "note": "水洗公衆トイレ資産記載、現在の開放保証なし"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-setohama-beach",
+      "name": "瀬戸浜海岸",
+      "region": "千葉県南房総市千倉町瀬戸2979-4地先",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-19",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_fee": null,
+        "parking_hours": null,
+        "parking_year_round": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "個別区域未確認",
+        "parking": "公式観光にあり、料金・通年・釣行利用未確認",
+        "toilets": "市観光案内にあり、時間・通年未確認",
+        "footing": "砂浜約200m・岩場（岩場は案内対象外）",
+        "safety": "季節外監視なし、遊泳自粛案内。県観光にキャンプ・BBQ・ジェットスキー・サーフィン・足ヒレ使用ブギーボード禁止記載、適用期間未確認",
+        "fish_species": []
+      },
+      "sources": [
+        {
+          "name": "県公式観光 瀬戸浜海水浴場",
+          "url": "https://maruchiba.jp/spot/detail_10704.html",
+          "type": "official",
+          "note": "駐車場・禁止事項・季節外遊泳注意"
+        },
+        {
+          "name": "南房総いいとこどり 瀬戸浜海岸",
+          "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=641",
+          "type": "official",
+          "note": "駐車場・トイレ・シャワー"
+        }
+      ]
     }
   ]
 }
