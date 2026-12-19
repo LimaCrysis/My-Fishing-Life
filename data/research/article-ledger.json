@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 177,
+  "unique_confirmed_articles_in_this_ledger": 188,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1607,6 +1607,105 @@
       "source_type": "private",
       "status": "read",
       "note": "砂浜魚種、漁港と混同しない"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/chikura.html",
+      "title": "千葉県 千倉漁港",
+      "place_id": "minamiboso-chikura-port",
+      "checked_on": "2026-12-19",
+      "source_type": "official",
+      "status": "read",
+      "note": "管理者・第3種、許可区画記載なし"
+    },
+    {
+      "url": "https://tsuriba.info/spot/271",
+      "title": "海の釣り場情報 千倉港",
+      "place_id": "minamiboso-chikura-port",
+      "checked_on": "2026-12-19",
+      "source_type": "private",
+      "status": "read",
+      "note": "設備・魚種・季節規制報告"
+    },
+    {
+      "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2288",
+      "title": "TURN南房総 千倉漁港",
+      "place_id": "minamiboso-chikura-port",
+      "checked_on": "2026-12-19",
+      "source_type": "private",
+      "status": "read",
+      "note": "2021年、サビキ・ちょい投げ・トイレ報告"
+    },
+    {
+      "url": "https://fish-on-search.jp/feature/tsuriba/chiba/article03/",
+      "title": "FISH ON 車横付け",
+      "place_id": "minamiboso-chikura-port",
+      "checked_on": "2026-12-19",
+      "source_type": "private",
+      "status": "read",
+      "note": "古い駐車・設備報告"
+    },
+    {
+      "url": "https://tsurerun.com/spots/chikura-port",
+      "title": "つれるん 千倉港",
+      "place_id": "minamiboso-chikura-port",
+      "checked_on": "2026-12-19",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026年11月時点の二次情報、部分規制と全面開放報告混在"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10662.html",
+      "title": "県公式観光 南千倉海岸",
+      "place_id": "minamiboso-minamichikura-beach",
+      "checked_on": "2026-12-19",
+      "source_type": "official",
+      "status": "read",
+      "note": "駐車場・砂浜・季節外遊泳注意"
+    },
+    {
+      "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=248",
+      "title": "南房総いいとこどり 南千倉海岸",
+      "place_id": "minamiboso-minamichikura-beach",
+      "checked_on": "2026-12-19",
+      "source_type": "official",
+      "status": "read",
+      "note": "駐車場・トイレ・シャワー"
+    },
+    {
+      "url": "https://www.skplaza.pref.chiba.lg.jp/clis-net/plugin/databases/detail/26/81/63275",
+      "title": "ちばりすネット 南千倉",
+      "place_id": "minamiboso-minamichikura-beach",
+      "checked_on": "2026-12-19",
+      "source_type": "official",
+      "status": "read",
+      "note": "2024-11-12更新、トイレ2箇所"
+    },
+    {
+      "url": "https://www.city.minamiboso.chiba.jp/cmsfiles/contents/0000007/7902/sougoukanrikeikaku.pdf",
+      "title": "南房総市公共施設管理計画",
+      "place_id": "minamiboso-minamichikura-beach",
+      "checked_on": "2026-12-19",
+      "source_type": "official",
+      "status": "read",
+      "note": "水洗公衆トイレ資産記載、現在の開放保証なし"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10704.html",
+      "title": "県公式観光 瀬戸浜海水浴場",
+      "place_id": "minamiboso-setohama-beach",
+      "checked_on": "2026-12-19",
+      "source_type": "official",
+      "status": "read",
+      "note": "駐車場・禁止事項・季節外遊泳注意"
+    },
+    {
+      "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=641",
+      "title": "南房総いいとこどり 瀬戸浜海岸",
+      "place_id": "minamiboso-setohama-beach",
+      "checked_on": "2026-12-19",
+      "source_type": "official",
+      "status": "read",
+      "note": "駐車場・トイレ・シャワー"
     }
   ]
 }
