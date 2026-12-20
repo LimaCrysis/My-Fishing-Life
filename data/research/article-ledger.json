@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 188,
+  "unique_confirmed_articles_in_this_ledger": 196,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1706,6 +1706,78 @@
       "source_type": "official",
       "status": "read",
       "note": "駐車場・トイレ・シャワー"
+    },
+    {
+      "url": "https://tsuriba.info/spot/272",
+      "title": "海の釣り場情報 白子港",
+      "place_id": "minamiboso-shirako-port",
+      "checked_on": "2026-12-20",
+      "source_type": "private",
+      "status": "read",
+      "note": "駐車欄と本文矛盾、港内トイレなし、河口魚種"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10989.html",
+      "title": "県公式観光 千歳駅前観光トイレ",
+      "place_id": "minamiboso-shirako-port",
+      "checked_on": "2026-12-20",
+      "source_type": "official",
+      "status": "read",
+      "note": "駅前24時間通年、市管理"
+    },
+    {
+      "url": "https://www.surfers-ocean.com/%E3%82%B5%E3%83%BC%E3%83%95%E3%82%A3%E3%83%B3%E6%B3%A2%E6%83%85%E5%A0%B1/%E5%8D%83%E5%80%89/",
+      "title": "Surfers’ Ocean 千倉・千歳",
+      "place_id": "minamiboso-chitose-beach",
+      "checked_on": "2026-12-20",
+      "source_type": "private",
+      "status": "read",
+      "note": "民間駐車場500〜1000円、釣行利用未確認"
+    },
+    {
+      "url": "https://tsuriba.info/spot/273",
+      "title": "海の釣り場情報 三島海岸",
+      "place_id": "minamiboso-mishima-beach",
+      "checked_on": "2026-12-20",
+      "source_type": "private",
+      "status": "read",
+      "note": "道の駅釣行駐車禁止報告、離岸流、キス実績"
+    },
+    {
+      "url": "https://www.minamibosocity-iju.jp/news/950/",
+      "title": "南房総市移住定住情報 サーフフィッシング",
+      "place_id": "minamiboso-mishima-beach",
+      "checked_on": "2026-12-20",
+      "source_type": "official",
+      "status": "read",
+      "note": "丸山川近くリバーサイド駐車場を釣行向け案内、瀬戸浜魚種"
+    },
+    {
+      "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2354",
+      "title": "TURN南房総 三島海岸",
+      "place_id": "minamiboso-mishima-beach",
+      "checked_on": "2026-12-20",
+      "source_type": "private",
+      "status": "read",
+      "note": "リバーサイド駐車案内、サーファー注意"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_12115.html",
+      "title": "県公式観光 ローズマリー公園外トイレ",
+      "place_id": "minamiboso-mishima-beach",
+      "checked_on": "2026-12-20",
+      "source_type": "official",
+      "status": "read",
+      "note": "24時間通年、所在地欄南房総市白子1501"
+    },
+    {
+      "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=206",
+      "title": "南房総いいとこどり 三島海岸",
+      "place_id": "minamiboso-mishima-beach",
+      "checked_on": "2026-12-20",
+      "source_type": "official",
+      "status": "read",
+      "note": "釣り利用紹介"
     }
   ]
 }
