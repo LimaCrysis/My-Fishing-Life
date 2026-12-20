@@ -3225,7 +3225,7 @@
       "region": "千葉県南房総市千倉町瀬戸2979-4地先",
       "status": "hold",
       "review_state": "priority_permission_verification",
-      "verified_on": "2026-12-19",
+      "verified_on": "2026-12-20",
       "integrated_into_mfl": false,
       "findings": {
         "parking_fee": null,
@@ -3237,12 +3237,15 @@
         "haze_suitability": null,
         "field_video": null,
         "construction_restrictions": null,
-        "fishing_permission": "個別区域未確認",
+        "fishing_permission": "市移住定住情報で釣り紹介あり、現行個別規制未確認",
         "parking": "公式観光にあり、料金・通年・釣行利用未確認",
         "toilets": "市観光案内にあり、時間・通年未確認",
         "footing": "砂浜約200m・岩場（岩場は案内対象外）",
         "safety": "季節外監視なし、遊泳自粛案内。県観光にキャンプ・BBQ・ジェットスキー・サーフィン・足ヒレ使用ブギーボード禁止記載、適用期間未確認",
-        "fish_species": []
+        "fish_species": [
+          "マゴチ",
+          "ヒラメ"
+        ]
       },
       "sources": [
         {
@@ -3256,6 +3259,156 @@
           "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=641",
           "type": "official",
           "note": "駐車場・トイレ・シャワー"
+        },
+        {
+          "name": "南房総市移住定住情報 サーフフィッシング",
+          "url": "https://www.minamibosocity-iju.jp/news/950/",
+          "type": "official",
+          "note": "丸山川近くリバーサイド駐車場を釣行向け案内、瀬戸浜魚種"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-shirako-port",
+      "name": "白子港",
+      "region": "千葉県南房総市",
+      "status": "hold",
+      "review_state": "low_priority",
+      "verified_on": "2026-12-20",
+      "integrated_into_mfl": false,
+      "findings": {
+        "fishing_permission": null,
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": "瀬戸川河口の民間報告のみ、港内未確認",
+        "field_video": null,
+        "construction_restrictions": null,
+        "parking": "民間資料の無料欄と港付近駐車不可の本文が矛盾。合法区画未確認",
+        "toilets": "港内なしとの民間報告、千歳駅前に市管理24時間通年トイレ",
+        "footing": "小堤防・岩礁、柵未確認",
+        "safety": "漁業優先、岩礁案内対象外",
+        "fish_species": [
+          "メジナ",
+          "クロダイ"
+        ]
+      },
+      "sources": [
+        {
+          "name": "海の釣り場情報 白子港",
+          "url": "https://tsuriba.info/spot/272",
+          "type": "private",
+          "note": "駐車欄と本文矛盾、港内トイレなし、河口魚種"
+        },
+        {
+          "name": "県公式観光 千歳駅前観光トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10989.html",
+          "type": "official",
+          "note": "駅前24時間通年、市管理"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-chitose-beach",
+      "name": "千歳海岸",
+      "region": "千葉県南房総市",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-20",
+      "integrated_into_mfl": false,
+      "findings": {
+        "fishing_permission": null,
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "parking": "民間駐車場500〜1000円報告、釣行利用・営業時間未確認",
+        "toilets": "民間駐車場一部にあり、千歳駅前24時間通年",
+        "footing": "砂浜",
+        "safety": "サーファーとの接触注意",
+        "fish_species": []
+      },
+      "sources": [
+        {
+          "name": "県公式観光 千歳駅前観光トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10989.html",
+          "type": "official",
+          "note": "駅前24時間通年、市管理"
+        },
+        {
+          "name": "Surfers’ Ocean 千倉・千歳",
+          "url": "https://www.surfers-ocean.com/%E3%82%B5%E3%83%BC%E3%83%95%E3%82%A3%E3%83%B3%E6%B3%A2%E6%83%85%E5%A0%B1/%E5%8D%83%E5%80%89/",
+          "type": "private",
+          "note": "民間駐車場500〜1000円、釣行利用未確認"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-mishima-beach",
+      "name": "三島海岸",
+      "region": "千葉県南房総市",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-20",
+      "integrated_into_mfl": false,
+      "findings": {
+        "fishing_permission": "市移住情報で丸山川付近の釣りを案内、現行個別規制未確認",
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": "市移住情報のサーフ釣り紹介あり、個別規制未確認",
+        "haze_suitability": "民間魚種記載のみ",
+        "field_video": null,
+        "construction_restrictions": null,
+        "parking": "市移住情報はリバーサイド駐車場を案内、民間は道の駅駐車場の釣行利用禁止と報告。区画・現行条件要確認",
+        "toilets": "道の駅外トイレ24時間通年",
+        "footing": "砂浜",
+        "safety": "離岸流、高波、サーファー",
+        "fish_species": [
+          "シロギス",
+          "マゴチ",
+          "ヒラメ",
+          "スズキ",
+          "イシモチ"
+        ]
+      },
+      "sources": [
+        {
+          "name": "海の釣り場情報 三島海岸",
+          "url": "https://tsuriba.info/spot/273",
+          "type": "private",
+          "note": "道の駅釣行駐車禁止報告、離岸流、キス実績"
+        },
+        {
+          "name": "南房総市移住定住情報 サーフフィッシング",
+          "url": "https://www.minamibosocity-iju.jp/news/950/",
+          "type": "official",
+          "note": "丸山川近くリバーサイド駐車場を釣行向け案内、瀬戸浜魚種"
+        },
+        {
+          "name": "TURN南房総 三島海岸",
+          "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2354",
+          "type": "private",
+          "note": "リバーサイド駐車案内、サーファー注意"
+        },
+        {
+          "name": "県公式観光 ローズマリー公園外トイレ",
+          "url": "https://maruchiba.jp/spot/detail_12115.html",
+          "type": "official",
+          "note": "24時間通年、所在地欄南房総市白子1501"
+        },
+        {
+          "name": "南房総いいとこどり 三島海岸",
+          "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=206",
+          "type": "official",
+          "note": "釣り利用紹介"
         }
       ]
     }
