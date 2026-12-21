@@ -3411,6 +3411,167 @@
           "note": "釣り利用紹介"
         }
       ]
+    },
+    {
+      "id": "minamiboso-wada-port",
+      "name": "和田漁港",
+      "region": "千葉県南房総市",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-21",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": "民間投げ釣り紹介のみ",
+        "haze_suitability": "民間魚種記載のみ",
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "県管理第2種漁港、許可区画未確認。民間2026年10月12日更新で部分規制、隣接マリーナ釣り禁止報告",
+        "parking": "民間駐車場報告あり、500円掲載、現行許可・料金未確認",
+        "toilets": "港内ありとの民間報告、時間未確認",
+        "footing": "岸壁・堤防・テトラ",
+        "safety": "外側堤防・立入禁止報告区域・漁業作業区域は案内対象外",
+        "fish_species": [
+          "アジ",
+          "イワシ",
+          "サヨリ",
+          "クロダイ",
+          "メジナ",
+          "アオリイカ",
+          "シロギス",
+          "イシモチ"
+        ]
+      },
+      "sources": [
+        {
+          "name": "千葉県 和田漁港",
+          "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/wada.html",
+          "type": "official",
+          "note": "2026年11月26日更新、県管理第2種"
+        },
+        {
+          "name": "TURN南房総 和田漁港",
+          "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2650",
+          "type": "private",
+          "note": "駐車・トイレ・外側堤防注意"
+        },
+        {
+          "name": "海の釣り場情報 和田港",
+          "url": "https://tsuriba.info/spot/274",
+          "type": "private",
+          "note": "500円駐車掲載、魚種・釣法"
+        },
+        {
+          "name": "釣りポータルJAPAN 和田漁港",
+          "url": "https://www.turi-portal.com/teibo/1301",
+          "type": "private",
+          "note": "部分立入禁止・マリーナ釣り禁止報告"
+        },
+        {
+          "name": "釣りネオ 和田漁港",
+          "url": "https://tsurineo.com/p/1r3rs0bz",
+          "type": "private",
+          "note": "沖側堤防立入禁止報告"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-hanazono-beach",
+      "name": "花園海岸",
+      "region": "千葉県南房総市",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-21",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": "市がサーフ釣り紹介、現行個別規制未確認",
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "市移住情報で釣り紹介、現行個別規制未確認",
+        "parking": "海岸自体なし、市は和田浦海水浴場駐車場・南房総市花園駐車場を案内、民間は花園無料と掲載、現行料金・時間未確認",
+        "toilets": "海岸自体なし、近隣設備は別扱い",
+        "footing": "砂浜、一部岩場",
+        "safety": "高波・離岸流・遊泳者に注意",
+        "fish_species": [
+          "シロギス",
+          "イシモチ",
+          "ヒラメ",
+          "マゴチ"
+        ]
+      },
+      "sources": [
+        {
+          "name": "南房総市移住定住情報 サーフフィッシング",
+          "url": "https://www.minamibosocity-iju.jp/news/950/",
+          "type": "official",
+          "note": "2023年6月26日掲載、花園海岸のキス釣りと近隣駐車場2か所を案内、海岸自体に設備なし"
+        },
+        {
+          "name": "釣りポータル 花園海岸",
+          "url": "https://www.turi-portal.com/teibo/1302",
+          "type": "private",
+          "note": "無料駐車報告、魚種、投げ釣り"
+        }
+      ]
+    },
+    {
+      "id": "minamiboso-wadaura-beach",
+      "name": "和田浦海岸",
+      "region": "千葉県南房総市",
+      "status": "hold",
+      "review_state": "priority_permission_verification",
+      "verified_on": "2026-12-21",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "県公式観光で海釣り紹介、現行個別区画未確認",
+        "parking": "公共駐車場あり、料金・時間・通年利用未確認",
+        "toilets": "公営トイレあり、時間未確認。別施設の和田浦駅トイレは24時間通年",
+        "footing": "砂浜・干潮時岩場",
+        "safety": "高波・遊泳者・岩場注意、海水浴場開設期間のサーフィン等制限",
+        "fish_species": []
+      },
+      "sources": [
+        {
+          "name": "県公式観光 和田浦海岸",
+          "url": "https://maruchiba.jp/spot/detail_11020.html",
+          "type": "official",
+          "note": "海釣り紹介、公共駐車場・トイレ"
+        },
+        {
+          "name": "南房総いいとこどり 和田浦海岸",
+          "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=162",
+          "type": "official",
+          "note": "駐車場内一方通行、設備"
+        },
+        {
+          "name": "県公式観光 和田浦海水浴場",
+          "url": "https://maruchiba.jp/spot/detail_10705.html",
+          "type": "official",
+          "note": "開設期間サーフィン・ボディーボード禁止、キャンプ・BBQ禁止"
+        },
+        {
+          "name": "県公式観光 和田浦駅トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10990.html",
+          "type": "official",
+          "note": "別施設、24時間通年"
+        }
+      ]
     }
   ]
 }
