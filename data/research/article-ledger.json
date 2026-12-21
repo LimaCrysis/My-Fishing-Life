@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 196,
+  "unique_confirmed_articles_in_this_ledger": 206,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1778,6 +1778,96 @@
       "source_type": "official",
       "status": "read",
       "note": "釣り利用紹介"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/wada.html",
+      "title": "千葉県 和田漁港",
+      "place_id": "minamiboso-wada-port",
+      "checked_on": "2026-12-21",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026年11月26日更新、県管理第2種"
+    },
+    {
+      "url": "https://mina-pre.chiba.jp/turn-minamiboso/archives/2650",
+      "title": "TURN南房総 和田漁港",
+      "place_id": "minamiboso-wada-port",
+      "checked_on": "2026-12-21",
+      "source_type": "private",
+      "status": "read",
+      "note": "駐車・トイレ・外側堤防注意"
+    },
+    {
+      "url": "https://tsuriba.info/spot/274",
+      "title": "海の釣り場情報 和田港",
+      "place_id": "minamiboso-wada-port",
+      "checked_on": "2026-12-21",
+      "source_type": "private",
+      "status": "read",
+      "note": "500円駐車掲載、魚種・釣法"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1301",
+      "title": "釣りポータルJAPAN 和田漁港",
+      "place_id": "minamiboso-wada-port",
+      "checked_on": "2026-12-21",
+      "source_type": "private",
+      "status": "read",
+      "note": "部分立入禁止・マリーナ釣り禁止報告"
+    },
+    {
+      "url": "https://tsurineo.com/p/1r3rs0bz",
+      "title": "釣りネオ 和田漁港",
+      "place_id": "minamiboso-wada-port",
+      "checked_on": "2026-12-21",
+      "source_type": "private",
+      "status": "read",
+      "note": "沖側堤防立入禁止報告"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1302",
+      "title": "釣りポータル 花園海岸",
+      "place_id": "minamiboso-hanazono-beach",
+      "checked_on": "2026-12-21",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料駐車報告、魚種、投げ釣り"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_11020.html",
+      "title": "県公式観光 和田浦海岸",
+      "place_id": "minamiboso-wadaura-beach",
+      "checked_on": "2026-12-21",
+      "source_type": "official",
+      "status": "read",
+      "note": "海釣り紹介、公共駐車場・トイレ"
+    },
+    {
+      "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=162",
+      "title": "南房総いいとこどり 和田浦海岸",
+      "place_id": "minamiboso-wadaura-beach",
+      "checked_on": "2026-12-21",
+      "source_type": "official",
+      "status": "read",
+      "note": "駐車場内一方通行、設備"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10705.html",
+      "title": "県公式観光 和田浦海水浴場",
+      "place_id": "minamiboso-wadaura-beach",
+      "checked_on": "2026-12-21",
+      "source_type": "official",
+      "status": "read",
+      "note": "開設期間サーフィン・ボディーボード禁止、キャンプ・BBQ禁止"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10990.html",
+      "title": "県公式観光 和田浦駅トイレ",
+      "place_id": "minamiboso-wadaura-beach",
+      "checked_on": "2026-12-21",
+      "source_type": "official",
+      "status": "read",
+      "note": "別施設、24時間通年"
     }
   ]
 }
