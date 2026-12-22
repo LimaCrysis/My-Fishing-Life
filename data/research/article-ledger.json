@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 206,
+  "unique_confirmed_articles_in_this_ledger": 216,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1868,6 +1868,96 @@
       "source_type": "official",
       "status": "read",
       "note": "別施設、24時間通年"
+    },
+    {
+      "url": "https://anglers.jp/areas/5398",
+      "title": "ANGLERS 江見漁港",
+      "place_id": "kamogawa-emi-port",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "市課名義の禁止表示"
+    },
+    {
+      "url": "https://tsurineo.com/p/4qegtdkc",
+      "title": "釣りネオ 江見漁港",
+      "place_id": "kamogawa-emi-port",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-10-11調査、原告知未確認"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_11703.html",
+      "title": "県公式観光 江見漁港内トイレ",
+      "place_id": "kamogawa-emi-port",
+      "checked_on": "2026-12-22",
+      "source_type": "official",
+      "status": "read",
+      "note": "24時間通年、漁港許可とは別"
+    },
+    {
+      "url": "https://tsuriba.info/spot/275",
+      "title": "海の釣り場情報 江見港",
+      "place_id": "kamogawa-emi-port",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "旧設備・魚種・釣法情報"
+    },
+    {
+      "url": "https://www.kamonavi.jp/member/%E6%B1%9F%E8%A6%8B%E6%B5%B7%E5%B2%B8/",
+      "title": "かもナビ 江見海岸",
+      "place_id": "kamogawa-emi-beach",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料駐車場、夏季海水浴場"
+    },
+    {
+      "url": "https://reikyo.co.jp/parking/",
+      "title": "れいきょう 江見海岸駐車場",
+      "place_id": "kamogawa-emi-beach",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "運営者案内、QR決済、現金不可、再入場不可"
+    },
+    {
+      "url": "https://www.city.kamogawa.lg.jp/map/oceanpark-parking.html",
+      "title": "鴨川市 道の駅駐車場",
+      "place_id": "kamogawa-tayuzaki-port",
+      "checked_on": "2026-12-22",
+      "source_type": "official",
+      "status": "read",
+      "note": "通年無料120台、市営漁港隣接"
+    },
+    {
+      "url": "https://tsuriba.info/spot/276",
+      "title": "海の釣り場情報 太夫崎港",
+      "place_id": "kamogawa-tayuzaki-port",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "2025-09-30更新、部分禁止、魚種"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1299",
+      "title": "釣りポータル 太夫崎漁港",
+      "place_id": "kamogawa-tayuzaki-port",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "全面禁止等の相違、越波"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/tayuzaki-port-fishing.html",
+      "title": "Bonjourphoto 太夫崎港",
+      "place_id": "kamogawa-tayuzaki-port",
+      "checked_on": "2026-12-22",
+      "source_type": "private",
+      "status": "read",
+      "note": "長い防波堤の禁止表示報告、駐車台数相違"
     }
   ]
 }
