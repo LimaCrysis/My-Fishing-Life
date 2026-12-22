@@ -3572,6 +3572,173 @@
           "note": "別施設、24時間通年"
         }
       ]
+    },
+    {
+      "id": "kamogawa-emi-port",
+      "name": "江見漁港",
+      "region": "千葉県鴨川市",
+      "status": "excluded",
+      "review_state": "permission_verification",
+      "verified_on": "2026-12-22",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": "旧資料の魚種記載のみ、案内不可",
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "市農林水産課名義の禁止表示を民間サイトで確認。表示期間2025-04-11以降、原告知・厳密な区域未確認。MFL案内除外",
+        "parking": "旧民間資料で無料、現行許可不明",
+        "toilets": "市管理の入口付近トイレ24時間通年",
+        "footing": "堤防・地磯（旧民間資料）",
+        "safety": "関係者以外立入制限報告",
+        "fish_species": [
+          "アジ",
+          "イワシ",
+          "メバル",
+          "ハゼ類",
+          "シロギス",
+          "メジナ",
+          "クロダイ",
+          "ウミタナゴ",
+          "スズキ"
+        ]
+      },
+      "sources": [
+        {
+          "name": "ANGLERS 江見漁港",
+          "url": "https://anglers.jp/areas/5398",
+          "type": "private",
+          "note": "市課名義の禁止表示"
+        },
+        {
+          "name": "釣りネオ 江見漁港",
+          "url": "https://tsurineo.com/p/4qegtdkc",
+          "type": "private",
+          "note": "2026-10-11調査、原告知未確認"
+        },
+        {
+          "name": "県公式観光 江見漁港内トイレ",
+          "url": "https://maruchiba.jp/spot/detail_11703.html",
+          "type": "official",
+          "note": "24時間通年、漁港許可とは別"
+        },
+        {
+          "name": "海の釣り場情報 江見港",
+          "url": "https://tsuriba.info/spot/275",
+          "type": "private",
+          "note": "旧設備・魚種・釣法情報"
+        }
+      ]
+    },
+    {
+      "id": "kamogawa-emi-beach",
+      "name": "江見海岸",
+      "region": "千葉県鴨川市",
+      "status": "hold",
+      "review_state": "permission_verification",
+      "verified_on": "2026-12-22",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "砂浜個別許可未確認、隣接漁港禁止報告と区別",
+        "parking": "かもナビ無料案内、別の民間有料駐車場あり、釣行利用未確認",
+        "toilets": "隣接漁港入口の市管理トイレ24時間通年、アクセス条件未確認",
+        "footing": "砂浜・磯",
+        "safety": "遊泳者・サーファー・高波注意",
+        "fish_species": []
+      },
+      "sources": [
+        {
+          "name": "かもナビ 江見海岸",
+          "url": "https://www.kamonavi.jp/member/%E6%B1%9F%E8%A6%8B%E6%B5%B7%E5%B2%B8/",
+          "type": "private",
+          "note": "無料駐車場、夏季海水浴場"
+        },
+        {
+          "name": "れいきょう 江見海岸駐車場",
+          "url": "https://reikyo.co.jp/parking/",
+          "type": "private",
+          "note": "運営者案内、QR決済、現金不可、再入場不可"
+        },
+        {
+          "name": "県公式観光 江見漁港内トイレ",
+          "url": "https://maruchiba.jp/spot/detail_11703.html",
+          "type": "official",
+          "note": "隣接施設"
+        }
+      ]
+    },
+    {
+      "id": "kamogawa-tayuzaki-port",
+      "name": "太夫崎漁港",
+      "region": "千葉県鴨川市",
+      "status": "hold",
+      "review_state": "permission_verification",
+      "verified_on": "2026-12-22",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "全面禁止・部分禁止・開放の民間情報が相違。公式原告知未確認、案内保留",
+        "parking": "隣接道の駅は市公式無料通年120台、釣行目的利用未確認",
+        "toilets": "道の駅にありとの民間報告、時間未確認",
+        "footing": "岸壁・堤防・テトラ",
+        "safety": "越波、長い堤防の禁止表示報告、テトラ案内外",
+        "fish_species": [
+          "メバル",
+          "カサゴ",
+          "メジナ",
+          "クロダイ",
+          "ウミタナゴ",
+          "スズキ",
+          "アジ",
+          "ヒラメ",
+          "アオリイカ"
+        ]
+      },
+      "sources": [
+        {
+          "name": "鴨川市 道の駅駐車場",
+          "url": "https://www.city.kamogawa.lg.jp/map/oceanpark-parking.html",
+          "type": "official",
+          "note": "通年無料120台、市営漁港隣接"
+        },
+        {
+          "name": "海の釣り場情報 太夫崎港",
+          "url": "https://tsuriba.info/spot/276",
+          "type": "private",
+          "note": "2025-09-30更新、部分禁止、魚種"
+        },
+        {
+          "name": "釣りポータル 太夫崎漁港",
+          "url": "https://www.turi-portal.com/teibo/1299",
+          "type": "private",
+          "note": "全面禁止等の相違、越波"
+        },
+        {
+          "name": "Bonjourphoto 太夫崎港",
+          "url": "https://www.bonjourphoto.yokohama/tayuzaki-port-fishing.html",
+          "type": "private",
+          "note": "長い防波堤の禁止表示報告、駐車台数相違"
+        }
+      ]
     }
   ]
 }
