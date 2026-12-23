@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 216,
+  "unique_confirmed_articles_in_this_ledger": 229,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -1958,6 +1958,123 @@
       "source_type": "private",
       "status": "read",
       "note": "長い防波堤の禁止表示報告、駐車台数相違"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1298",
+      "title": "釣りポータル 太海漁港",
+      "place_id": "kamogawa-futomi-port",
+      "checked_on": "2026-12-23",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-10-02更新、コマセ規制、駐車1000円報告"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/hamanabuto-fishing-port.html",
+      "title": "Bonjourphoto 浜波太漁港",
+      "place_id": "kamogawa-futomi-port",
+      "checked_on": "2026-12-23",
+      "source_type": "private",
+      "status": "read",
+      "note": "駐車利用状況不明、港内公衆トイレ未確認"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10683.html",
+      "title": "県公式観光 太海海岸",
+      "place_id": "kamogawa-futomi-beach",
+      "checked_on": "2026-12-23",
+      "source_type": "official",
+      "status": "read",
+      "note": "臨時無料20台"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10930.html",
+      "title": "県公式観光 太海海岸公衆トイレ",
+      "place_id": "kamogawa-futomi-beach",
+      "checked_on": "2026-12-23",
+      "source_type": "official",
+      "status": "read",
+      "note": "24時間通年、市管理"
+    },
+    {
+      "url": "https://kamotabi.jp/news/detail/165",
+      "title": "カモ旅 海水浴場2026",
+      "place_id": "kamogawa-futomi-beach",
+      "checked_on": "2026-12-23",
+      "source_type": "official",
+      "status": "read",
+      "note": "釣り紹介、2026夏季7/25〜8/23、臨時駐車"
+    },
+    {
+      "url": "https://www.city.kamogawa.lg.jp/uploaded/attachment/12838.pdf#page=41",
+      "title": "鴨川市 駐車場資料",
+      "place_id": "kamogawa-futomi-beach",
+      "checked_on": "2026-12-23",
+      "source_type": "official",
+      "status": "read",
+      "note": "太海駅前は海水浴シーズンのみ、旧施設駐車料金資料"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/futomi-beach.html",
+      "title": "Bonjourphoto 太海海水浴場",
+      "place_id": "kamogawa-futomi-beach",
+      "checked_on": "2026-12-23",
+      "source_type": "private",
+      "status": "read",
+      "note": "ちょい投げ・魚種、公式許可未確認"
+    },
+    {
+      "url": "https://kamotabi.jp/news/detail/19",
+      "title": "カモ旅 運営告知",
+      "place_id": "kamogawa-futomi-flower-center",
+      "checked_on": "2026-12-23",
+      "source_type": "operator",
+      "status": "read",
+      "note": "2026-11-17、C&R、持込不可、海岸立入禁止"
+    },
+    {
+      "url": "https://www.city.kamogawa.lg.jp/site/kamogawa-kanko/848.html",
+      "title": "鴨川市 磯釣りセンター",
+      "place_id": "kamogawa-futomi-flower-center",
+      "checked_on": "2026-12-23",
+      "source_type": "official",
+      "status": "read",
+      "note": "立体駐車場閉鎖、施設営業"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_13032.html",
+      "title": "県公式観光 磯釣りセンター",
+      "place_id": "kamogawa-futomi-flower-center",
+      "checked_on": "2026-12-23",
+      "source_type": "official",
+      "status": "read",
+      "note": "無料駐車、料金"
+    },
+    {
+      "url": "https://tokyoinnerbayfishing.net/chiba-ken/%E9%B4%A8%E5%B7%9D%E5%B8%82%E3%81%AE%E9%87%A3%E3%82%8A%E5%A0%B4/%E5%A4%AA%E6%B5%B7%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E7%A3%AF%E9%87%A3%E3%82%8A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/",
+      "title": "東京湾奥釣り場探検隊 太海フラワー磯釣りセンター",
+      "place_id": "kamogawa-futomi-flower-center",
+      "checked_on": "2026-12-23",
+      "source_type": "private",
+      "status": "read",
+      "note": "管理釣り堀紹介"
+    },
+    {
+      "url": "https://uosoku.com/home/kanto/chiba/awa/center/",
+      "title": "魚速報 太海フラワーセンター下",
+      "place_id": "kamogawa-futomi-flower-rocks",
+      "checked_on": "2026-12-23",
+      "source_type": "private",
+      "status": "read",
+      "note": "無料24時間紹介とロープ記載が混在"
+    },
+    {
+      "url": "https://www.bonjourphoto.yokohama/futomi-rock-fishing.html",
+      "title": "Bonjourphoto 太海の磯",
+      "place_id": "kamogawa-futomi-flower-rocks",
+      "checked_on": "2026-12-23",
+      "source_type": "private",
+      "status": "read",
+      "note": "自然海岸への立入禁止、渡船別扱い"
     }
   ]
 }
