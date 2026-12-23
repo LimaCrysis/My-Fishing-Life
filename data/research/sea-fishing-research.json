@@ -3739,6 +3739,218 @@
           "note": "長い防波堤の禁止表示報告、駐車台数相違"
         }
       ]
+    },
+    {
+      "id": "kamogawa-futomi-port",
+      "name": "太海漁港（浜波太漁港）",
+      "region": "千葉県鴨川市",
+      "status": "hold",
+      "review_state": "low_priority",
+      "verified_on": "2026-12-23",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "公式許可区画未確認。民間で部分規制、4〜12月コマセ禁止報告",
+        "parking": "旧有料駐車場1000円報告と閉鎖可能性の情報が相違",
+        "toilets": "港内常時利用可能な公衆トイレ未確認",
+        "footing": "岸壁・堤防・岩礁",
+        "safety": "送電線、係留船、狭い道路。岩礁案内外",
+        "fish_species": [
+          "アジ",
+          "クロダイ",
+          "メジナ",
+          "スズキ",
+          "アオリイカ",
+          "カサゴ"
+        ]
+      },
+      "sources": [
+        {
+          "name": "釣りポータル 太海漁港",
+          "url": "https://www.turi-portal.com/teibo/1298",
+          "type": "private",
+          "note": "2026-10-02更新、コマセ規制、駐車1000円報告"
+        },
+        {
+          "name": "Bonjourphoto 浜波太漁港",
+          "url": "https://www.bonjourphoto.yokohama/hamanabuto-fishing-port.html",
+          "type": "private",
+          "note": "駐車利用状況不明、港内公衆トイレ未確認"
+        }
+      ]
+    },
+    {
+      "id": "kamogawa-futomi-beach",
+      "name": "太海海岸",
+      "region": "千葉県鴨川市",
+      "status": "hold",
+      "review_state": "high_priority",
+      "verified_on": "2026-12-23",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": "夏季無料、通年駐車未確定",
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": "ちょい投げ民間紹介、公式条件未確認",
+        "haze_suitability": "マハゼ実釣未確認",
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "公式観光で釣り紹介、現行区域・季節条件未確認",
+        "parking": "JR太海駅前臨時20台、海水浴シーズンのみ",
+        "toilets": "市管理公衆トイレ24時間通年",
+        "footing": "砂浜・岩礁",
+        "safety": "遊泳者・SUP等との接触、岩礁を避ける",
+        "fish_species": [
+          "ウミタナゴ",
+          "メジナ",
+          "ベラ",
+          "小型根魚",
+          "ハゼ類"
+        ]
+      },
+      "sources": [
+        {
+          "name": "県公式観光 太海海岸",
+          "url": "https://maruchiba.jp/spot/detail_10683.html",
+          "type": "official",
+          "note": "臨時無料20台"
+        },
+        {
+          "name": "県公式観光 太海海岸公衆トイレ",
+          "url": "https://maruchiba.jp/spot/detail_10930.html",
+          "type": "official",
+          "note": "24時間通年、市管理"
+        },
+        {
+          "name": "カモ旅 海水浴場2026",
+          "url": "https://kamotabi.jp/news/detail/165",
+          "type": "official",
+          "note": "釣り紹介、2026夏季7/25〜8/23、臨時駐車"
+        },
+        {
+          "name": "鴨川市 駐車場資料",
+          "url": "https://www.city.kamogawa.lg.jp/uploaded/attachment/12838.pdf#page=41",
+          "type": "official",
+          "note": "太海駅前は海水浴シーズンのみ、旧施設駐車料金資料"
+        },
+        {
+          "name": "Bonjourphoto 太海海水浴場",
+          "url": "https://www.bonjourphoto.yokohama/futomi-beach.html",
+          "type": "private",
+          "note": "ちょい投げ・魚種、公式許可未確認"
+        }
+      ]
+    },
+    {
+      "id": "kamogawa-futomi-flower-center",
+      "name": "太海フラワー磯釣りセンター",
+      "region": "千葉県鴨川市",
+      "status": "excluded",
+      "review_state": "managed_facility",
+      "verified_on": "2026-12-23",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": "県観光無料、旧市資料500円、現行運営条件要確認",
+        "fence": null,
+        "night_fishing_permission": "営業時間9:30〜16:00、最終15:00",
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "管理釣り堀のみ、全魚リリース、竿餌持込不可",
+        "parking": "施設入口駐車場、立体駐車場2024年4月閉鎖",
+        "toilets": null,
+        "footing": "管理釣り堀",
+        "safety": "荒天休業、自然海岸への立入禁止",
+        "fish_species": [
+          "メジナ",
+          "シマアジ",
+          "カンパチ",
+          "イシダイ",
+          "カサゴ"
+        ],
+        "fee": "貸竿餌付き2000円、追加餌200円"
+      },
+      "sources": [
+        {
+          "name": "カモ旅 運営告知",
+          "url": "https://kamotabi.jp/news/detail/19",
+          "type": "operator",
+          "note": "2026-11-17、C&R、持込不可、海岸立入禁止"
+        },
+        {
+          "name": "鴨川市 磯釣りセンター",
+          "url": "https://www.city.kamogawa.lg.jp/site/kamogawa-kanko/848.html",
+          "type": "official",
+          "note": "立体駐車場閉鎖、施設営業"
+        },
+        {
+          "name": "県公式観光 磯釣りセンター",
+          "url": "https://maruchiba.jp/spot/detail_13032.html",
+          "type": "official",
+          "note": "無料駐車、料金"
+        },
+        {
+          "name": "東京湾奥釣り場探検隊 太海フラワー磯釣りセンター",
+          "url": "https://tokyoinnerbayfishing.net/chiba-ken/%E9%B4%A8%E5%B7%9D%E5%B8%82%E3%81%AE%E9%87%A3%E3%82%8A%E5%A0%B4/%E5%A4%AA%E6%B5%B7%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E7%A3%AF%E9%87%A3%E3%82%8A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/",
+          "type": "private",
+          "note": "管理釣り堀紹介"
+        }
+      ]
+    },
+    {
+      "id": "kamogawa-futomi-flower-rocks",
+      "name": "太海フラワーセンター下の自然海岸",
+      "region": "千葉県鴨川市",
+      "status": "excluded",
+      "review_state": "access_restricted",
+      "verified_on": "2026-12-23",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "fishing_permission": "駐車場から自然海岸への立入禁止を運営告知で確認。海岸全域の法的禁止とは区別",
+        "parking": "施設駐車場からのアクセス不可",
+        "toilets": null,
+        "footing": "地磯",
+        "safety": "越波、滑落、規制経路を案内しない",
+        "fish_species": []
+      },
+      "sources": [
+        {
+          "name": "カモ旅 運営告知",
+          "url": "https://kamotabi.jp/news/detail/19",
+          "type": "operator",
+          "note": "漁協依頼による駐車場から海岸立入禁止"
+        },
+        {
+          "name": "魚速報 太海フラワーセンター下",
+          "url": "https://uosoku.com/home/kanto/chiba/awa/center/",
+          "type": "private",
+          "note": "無料24時間紹介とロープ記載が混在"
+        },
+        {
+          "name": "Bonjourphoto 太海の磯",
+          "url": "https://www.bonjourphoto.yokohama/futomi-rock-fishing.html",
+          "type": "private",
+          "note": "自然海岸への立入禁止、渡船別扱い"
+        }
+      ]
     }
   ]
 }
