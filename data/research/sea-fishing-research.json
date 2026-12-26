@@ -3951,6 +3951,136 @@
           "note": "自然海岸への立入禁止、渡船別扱い"
         }
       ]
+    },
+    {
+      "id": "kamogawa-hamaogi-port",
+      "name": "浜荻漁港",
+      "region": "千葉県鴨川市",
+      "status": "excluded",
+      "review_state": "access_restricted_reports",
+      "verified_on": "2026-12-26",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "manager": "鴨川市",
+        "fishing_permission": "2026年8月更新民間資料で関係者以外立入禁止。公式原告知未確認",
+        "parking": "従来の無料情報のみ、現行利用不可として案内しない",
+        "toilets": "資料間相違",
+        "footing": "岸壁・テトラ",
+        "safety": "立入制限報告・外側テトラ",
+        "fish_species": [
+          "アジ",
+          "イワシ",
+          "クロダイ",
+          "メジナ"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://uosoku.com/home/kanto/chiba/soto/hamaogiko/",
+          "name": "魚速報 浜荻港",
+          "type": "private",
+          "note": "2026-08-13更新、関係者以外立入禁止"
+        },
+        {
+          "url": "https://fish-on-search.jp/fishing-spot/hamaogi-harbor/",
+          "name": "FISH ON 浜萩港",
+          "type": "private",
+          "note": "2024-04-28立入禁止情報"
+        },
+        {
+          "url": "https://www.turi-portal.com/teibo/1294",
+          "name": "釣りポータル 浜荻",
+          "type": "private",
+          "note": "全面禁止と開放情報が相違"
+        },
+        {
+          "url": "https://tsuriba.info/spot/280",
+          "name": "海の釣り場情報 浜荻",
+          "type": "private",
+          "note": "部分規制・従来設備情報"
+        },
+        {
+          "url": "https://www.city.kamogawa.lg.jp/uploaded/attachment/8018.pdf",
+          "name": "鴨川市過疎地域持続的発展計画",
+          "type": "official",
+          "note": "市管理第2種浜荻、県管理天津"
+        }
+      ]
+    },
+    {
+      "id": "kamogawa-amatsu-port",
+      "name": "天津漁港",
+      "region": "千葉県鴨川市",
+      "status": "hold",
+      "review_state": "partial_access_restriction",
+      "verified_on": "2026-12-26",
+      "integrated_into_mfl": false,
+      "findings": {
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "manager": "千葉県",
+        "fishing_permission": "港内岸壁の民間紹介あり、公式許可未確認",
+        "parking": "港奥無料との民間報告、合法的利用未確認",
+        "toilets": "天津ポートパークは城崎海岸隣接、港内設備と混同しない",
+        "footing": "岸壁・堤防",
+        "safety": "赤灯先端・白灯堤防の立入禁止報告、外側テトラ除外",
+        "fish_species": [
+          "アジ",
+          "イワシ",
+          "サバ",
+          "クロダイ",
+          "サヨリ",
+          "スズキ",
+          "シロギス",
+          "メゴチ"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/amatsu.html",
+          "name": "千葉県 天津漁港",
+          "type": "official",
+          "note": "2026-04-16更新、県管理第3種"
+        },
+        {
+          "url": "https://chiba.turihiroba.com/turiba/tibaamatukou.html",
+          "name": "釣り広場 天津港",
+          "type": "private",
+          "note": "赤灯先端・白灯付根規制報告"
+        },
+        {
+          "url": "https://www.turi-portal.com/teibo/1293",
+          "name": "釣りポータル 天津",
+          "type": "private",
+          "note": "部分規制、港奥駐車報告"
+        },
+        {
+          "url": "https://www.costa-fs.com/point/67/",
+          "name": "Costa 天津港",
+          "type": "private",
+          "note": "魚種・過去釣法、規制未反映の可能性"
+        },
+        {
+          "url": "https://www.city.kamogawa.lg.jp/map/amatsuportpark.html",
+          "name": "市公式 天津ポートパーク駐車場",
+          "type": "official",
+          "note": "城崎海岸隣接、通年無料79台、港内駐車とは別"
+        }
+      ]
     }
   ]
 }
