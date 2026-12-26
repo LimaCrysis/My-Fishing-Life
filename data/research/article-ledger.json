@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 229,
+  "unique_confirmed_articles_in_this_ledger": 239,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -2075,6 +2075,96 @@
       "source_type": "private",
       "status": "read",
       "note": "自然海岸への立入禁止、渡船別扱い"
+    },
+    {
+      "url": "https://uosoku.com/home/kanto/chiba/soto/hamaogiko/",
+      "title": "魚速報 浜荻港",
+      "place_id": "kamogawa-hamaogi-port",
+      "checked_on": "2026-12-26",
+      "source_type": "private",
+      "status": "read",
+      "note": "2026-08-13更新、関係者以外立入禁止"
+    },
+    {
+      "url": "https://fish-on-search.jp/fishing-spot/hamaogi-harbor/",
+      "title": "FISH ON 浜萩港",
+      "place_id": "kamogawa-hamaogi-port",
+      "checked_on": "2026-12-26",
+      "source_type": "private",
+      "status": "read",
+      "note": "2024-04-28立入禁止情報"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1294",
+      "title": "釣りポータル 浜荻",
+      "place_id": "kamogawa-hamaogi-port",
+      "checked_on": "2026-12-26",
+      "source_type": "private",
+      "status": "read",
+      "note": "全面禁止と開放情報が相違"
+    },
+    {
+      "url": "https://tsuriba.info/spot/280",
+      "title": "海の釣り場情報 浜荻",
+      "place_id": "kamogawa-hamaogi-port",
+      "checked_on": "2026-12-26",
+      "source_type": "private",
+      "status": "read",
+      "note": "部分規制・従来設備情報"
+    },
+    {
+      "url": "https://www.city.kamogawa.lg.jp/uploaded/attachment/8018.pdf",
+      "title": "鴨川市過疎地域持続的発展計画",
+      "place_id": "kamogawa-hamaogi-port",
+      "checked_on": "2026-12-26",
+      "source_type": "official",
+      "status": "read",
+      "note": "市管理第2種浜荻、県管理天津"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/amatsu.html",
+      "title": "千葉県 天津漁港",
+      "place_id": "kamogawa-amatsu-port",
+      "checked_on": "2026-12-26",
+      "source_type": "official",
+      "status": "read",
+      "note": "2026-04-16更新、県管理第3種"
+    },
+    {
+      "url": "https://chiba.turihiroba.com/turiba/tibaamatukou.html",
+      "title": "釣り広場 天津港",
+      "place_id": "kamogawa-amatsu-port",
+      "checked_on": "2026-12-26",
+      "source_type": "private",
+      "status": "read",
+      "note": "赤灯先端・白灯付根規制報告"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1293",
+      "title": "釣りポータル 天津",
+      "place_id": "kamogawa-amatsu-port",
+      "checked_on": "2026-12-26",
+      "source_type": "private",
+      "status": "read",
+      "note": "部分規制、港奥駐車報告"
+    },
+    {
+      "url": "https://www.costa-fs.com/point/67/",
+      "title": "Costa 天津港",
+      "place_id": "kamogawa-amatsu-port",
+      "checked_on": "2026-12-26",
+      "source_type": "private",
+      "status": "read",
+      "note": "魚種・過去釣法、規制未反映の可能性"
+    },
+    {
+      "url": "https://www.city.kamogawa.lg.jp/map/amatsuportpark.html",
+      "title": "市公式 天津ポートパーク駐車場",
+      "place_id": "kamogawa-amatsu-port",
+      "checked_on": "2026-12-26",
+      "source_type": "official",
+      "status": "read",
+      "note": "城崎海岸隣接、通年無料79台、港内駐車とは別"
     }
   ]
 }
