@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 239,
+  "unique_confirmed_articles_in_this_ledger": 245,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -2165,6 +2165,54 @@
       "source_type": "official",
       "status": "read",
       "note": "城崎海岸隣接、通年無料79台、港内駐車とは別"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10685.html",
+      "title": "県公式観光・城崎海水浴場",
+      "source_type": "official",
+      "place_id": "kamogawa-shirosaki-beach",
+      "checked_on": "2026-12-27",
+      "status": "read"
+    },
+    {
+      "url": "https://kamotabi.co.jp/swimming-beaches/",
+      "title": "カモ旅・海水浴場",
+      "source_type": "official",
+      "place_id": "kamogawa-shirosaki-beach",
+      "checked_on": "2026-12-27",
+      "status": "read"
+    },
+    {
+      "url": "https://tsuriba.info/spot/283",
+      "title": "海の釣り場情報・城崎海岸",
+      "source_type": "private",
+      "place_id": "kamogawa-shirosaki-beach",
+      "checked_on": "2026-12-27",
+      "status": "read"
+    },
+    {
+      "url": "https://fishing-rungun.com/shirosaki-kaigan/",
+      "title": "釣りの教科書・城崎海水浴場",
+      "source_type": "private",
+      "place_id": "kamogawa-shirosaki-beach",
+      "checked_on": "2026-12-27",
+      "status": "read"
+    },
+    {
+      "url": "https://chiba.turihiroba.com/turiba/tibasirosakikaigann.html",
+      "title": "釣り広場・城崎海岸",
+      "source_type": "private",
+      "place_id": "kamogawa-shirosaki-beach",
+      "checked_on": "2026-12-27",
+      "status": "read"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vRPTdediehk",
+      "title": "城崎海岸サーフ釣行動画（説明文のみ）",
+      "source_type": "private",
+      "place_id": "kamogawa-shirosaki-beach",
+      "checked_on": "2026-12-27",
+      "status": "metadata_only"
     }
   ]
 }
