@@ -4081,6 +4081,78 @@
           "note": "城崎海岸隣接、通年無料79台、港内駐車とは別"
         }
       ]
+    },
+    {
+      "id": "kamogawa-shirosaki-beach",
+      "name": "城崎海岸・神明川河口",
+      "region": "千葉県鴨川市天津",
+      "status": "hold",
+      "review_state": "high_priority",
+      "verified_on": "2026-12-27",
+      "findings": {
+        "fishing_permission": null,
+        "parking": "天津ポートパーク79台・ふれあいの海辺公園60台、常設公設無料",
+        "parking_hours": null,
+        "parking_fee": 0,
+        "toilets": "両駐車場に設置、市資料確認。利用時間未確認",
+        "footing": "砂浜・一部岩礁",
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "fish_species": [
+          "シロギス",
+          "イシモチ",
+          "ヒラメ",
+          "マゴチ",
+          "スズキ",
+          "クロダイ"
+        ],
+        "fish_species_source": "private",
+        "field_video": "https://www.youtube.com/watch?v=vRPTdediehk",
+        "video_verified": false,
+        "construction_restrictions": null,
+        "seasonal_note": "2026年海水浴場開設7/19〜8/23。遊泳者がいる場合は釣りを避ける。公式釣り禁止区画未確認",
+        "river_safety": "雨天増水時の渡河を避ける。河口を別地点に重複登録しない"
+      },
+      "sources": [
+        {
+          "url": "https://maruchiba.jp/spot/detail_10685.html",
+          "name": "県公式観光・城崎海水浴場",
+          "type": "official"
+        },
+        {
+          "url": "https://kamotabi.co.jp/swimming-beaches/",
+          "name": "カモ旅・海水浴場",
+          "type": "official"
+        },
+        {
+          "url": "https://www.city.kamogawa.lg.jp/uploaded/attachment/12838.pdf#page=41",
+          "name": "市内駐車場資料",
+          "type": "official"
+        },
+        {
+          "url": "https://tsuriba.info/spot/283",
+          "name": "海の釣り場情報・城崎海岸",
+          "type": "private"
+        },
+        {
+          "url": "https://fishing-rungun.com/shirosaki-kaigan/",
+          "name": "釣りの教科書・城崎海水浴場",
+          "type": "private"
+        },
+        {
+          "url": "https://chiba.turihiroba.com/turiba/tibasirosakikaigann.html",
+          "name": "釣り広場・城崎海岸",
+          "type": "private"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vRPTdediehk",
+          "name": "城崎海岸サーフ釣行動画（説明文のみ）",
+          "type": "private"
+        }
+      ],
+      "integrated_into_mfl": false
     }
   ]
 }
