@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 245,
+  "unique_confirmed_articles_in_this_ledger": 259,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -2213,6 +2213,118 @@
       "place_id": "kamogawa-shirosaki-beach",
       "checked_on": "2026-12-27",
       "status": "metadata_only"
+    },
+    {
+      "url": "https://www.city.katsuura.lg.jp/page/1164.html",
+      "title": "勝浦市 鵜原理想郷",
+      "source_type": "official",
+      "place_id": "katsuura-ubara-beach",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.city.katsuura.lg.jp/uploaded/attachment/2431.pdf#page=9",
+      "title": "勝浦市 公衆トイレ仕様",
+      "source_type": "official",
+      "place_id": "katsuura-ubara-beach",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/cs-isumi/siryo/kaigan/",
+      "title": "県 海岸保全指定区域",
+      "source_type": "official",
+      "place_id": "katsuura-ubara-beach",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://tsuriba.info/spot/292",
+      "title": "鵜原海岸",
+      "source_type": "private",
+      "place_id": "katsuura-ubara-beach",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://chiba.turihiroba.com/turiba/tibaubarakaigann.html",
+      "title": "鵜原海岸 釣り広場",
+      "source_type": "private",
+      "place_id": "katsuura-ubara-beach",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.city.katsuura.lg.jp/site/city-promotion/3883.html",
+      "title": "勝浦市 海水浴",
+      "source_type": "official",
+      "place_id": "katsuura-ubara-beach",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/gj-nanbu/documents/r5jigyougaiyou.pdf#page=21",
+      "title": "県 漁港管理一覧",
+      "source_type": "official",
+      "place_id": "katsuura-ubara-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://tsuriba.info/spot/291",
+      "title": "鵜原港",
+      "source_type": "private",
+      "place_id": "katsuura-ubara-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://uosoku.com/home/kanto/chiba/soto/ubarako/",
+      "title": "鵜原港 魚速報",
+      "source_type": "private",
+      "place_id": "katsuura-ubara-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://tsuriba.info/spot/296",
+      "title": "松部港",
+      "source_type": "private",
+      "place_id": "katsuura-matsube-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.costa-fs.com/point/54/",
+      "title": "松部港 Costa",
+      "source_type": "private",
+      "place_id": "katsuura-matsube-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1283",
+      "title": "松部漁港 釣りポータル",
+      "source_type": "private",
+      "place_id": "katsuura-matsube-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://fish-on-search.jp/feature/tsuriba/chiba/article02/",
+      "title": "松部漁港 FISH ON",
+      "source_type": "private",
+      "place_id": "katsuura-matsube-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/suisan/toukeidata/koyou/suisan/documents/r6handbook1.pdf#page=42",
+      "title": "県 漁港一覧",
+      "source_type": "official",
+      "place_id": "katsuura-matsube-port",
+      "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
     }
   ]
 }
