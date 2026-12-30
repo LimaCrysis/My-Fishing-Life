@@ -4153,6 +4153,188 @@
         }
       ],
       "integrated_into_mfl": false
+    },
+    {
+      "id": "katsuura-ubara-beach",
+      "name": "鵜原海岸",
+      "region": "千葉県勝浦市",
+      "status": "hold",
+      "review_state": "high_priority",
+      "verified_on": "2026-12-30",
+      "findings": {
+        "fishing_permission": null,
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": "民間魚種記載のみ",
+        "field_video": null,
+        "construction_restrictions": null,
+        "parking": "民間無料報告。理想郷専用10台は釣行用に転用しない",
+        "toilets": "市資料2023年3月時点で東西2か所",
+        "footing": "砂浜・岩礁、砂浜のみ対象",
+        "fish_species": [
+          "シロギス",
+          "イシモチ",
+          "ヒラメ",
+          "マゴチ",
+          "クロダイ"
+        ],
+        "casting_reports": true,
+        "seasonal_note": "夏季海水浴場。釣り制限の民間報告あり。県管理海岸と漁港区域の境界未確定",
+        "fish_species_source": "private"
+      },
+      "sources": [
+        {
+          "url": "https://www.city.katsuura.lg.jp/page/1164.html",
+          "name": "勝浦市 鵜原理想郷",
+          "type": "official"
+        },
+        {
+          "url": "https://www.city.katsuura.lg.jp/uploaded/attachment/2431.pdf#page=9",
+          "name": "勝浦市 公衆トイレ仕様",
+          "type": "official"
+        },
+        {
+          "url": "https://www.pref.chiba.lg.jp/cs-isumi/siryo/kaigan/",
+          "name": "県 海岸保全指定区域",
+          "type": "official"
+        },
+        {
+          "url": "https://tsuriba.info/spot/292",
+          "name": "鵜原海岸",
+          "type": "private"
+        },
+        {
+          "url": "https://chiba.turihiroba.com/turiba/tibaubarakaigann.html",
+          "name": "鵜原海岸 釣り広場",
+          "type": "private"
+        },
+        {
+          "url": "https://www.city.katsuura.lg.jp/site/city-promotion/3883.html",
+          "name": "勝浦市 海水浴",
+          "type": "official"
+        }
+      ],
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "katsuura-ubara-port",
+      "name": "鵜原漁港（勝場・長入）",
+      "region": "千葉県勝浦市",
+      "status": "hold",
+      "review_state": "low_priority",
+      "verified_on": "2026-12-30",
+      "findings": {
+        "fishing_permission": null,
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "manager": "勝浦市、第1種",
+        "parking": "民間無料報告のみ、正式駐車許可未確認",
+        "toilets": "港内なしとの民間報告",
+        "footing": "岸壁・小堤防",
+        "fish_species": [
+          "アジ",
+          "イワシ",
+          "クロダイ",
+          "メジナ",
+          "アオリイカ"
+        ],
+        "restriction_note": "コマセ禁止報告あり、公式未確認。民間サビキ紹介と矛盾",
+        "fish_species_source": "private"
+      },
+      "sources": [
+        {
+          "url": "https://www.city.katsuura.lg.jp/page/1164.html",
+          "name": "勝浦市 鵜原理想郷",
+          "type": "official"
+        },
+        {
+          "url": "https://www.pref.chiba.lg.jp/gj-nanbu/documents/r5jigyougaiyou.pdf#page=21",
+          "name": "県 漁港管理一覧",
+          "type": "official"
+        },
+        {
+          "url": "https://tsuriba.info/spot/291",
+          "name": "鵜原港",
+          "type": "private"
+        },
+        {
+          "url": "https://uosoku.com/home/kanto/chiba/soto/ubarako/",
+          "name": "鵜原港 魚速報",
+          "type": "private"
+        }
+      ],
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "katsuura-matsube-port",
+      "name": "松部漁港",
+      "region": "千葉県勝浦市",
+      "status": "hold",
+      "review_state": "low_priority",
+      "verified_on": "2026-12-30",
+      "findings": {
+        "fishing_permission": null,
+        "parking_hours": null,
+        "parking_fee": null,
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "parking": "港内車両進入禁止掲示の民間報告。外部有料駐車1000円報告、現行条件未確認",
+        "toilets": "港内なしとの民間報告、外部施設利用条件未確認",
+        "footing": "岸壁・堤防・テトラ",
+        "fish_species": [
+          "アジ",
+          "シロギス",
+          "クロダイ",
+          "メジナ",
+          "カサゴ",
+          "メバル",
+          "ショゴ"
+        ],
+        "casting_reports": true,
+        "restriction_note": "白灯堤防立入禁止、南側堤防釣り禁止の民間報告。公式原告知未取得",
+        "fish_species_source": "private"
+      },
+      "sources": [
+        {
+          "url": "https://tsuriba.info/spot/296",
+          "name": "松部港",
+          "type": "private"
+        },
+        {
+          "url": "https://www.costa-fs.com/point/54/",
+          "name": "松部港 Costa",
+          "type": "private"
+        },
+        {
+          "url": "https://www.turi-portal.com/teibo/1283",
+          "name": "松部漁港 釣りポータル",
+          "type": "private"
+        },
+        {
+          "url": "https://fish-on-search.jp/feature/tsuriba/chiba/article02/",
+          "name": "松部漁港 FISH ON",
+          "type": "private"
+        },
+        {
+          "url": "https://www.pref.chiba.lg.jp/suisan/toukeidata/koyou/suisan/documents/r6handbook1.pdf#page=42",
+          "name": "県 漁港一覧",
+          "type": "official"
+        }
+      ],
+      "integrated_into_mfl": false
     }
   ]
 }
