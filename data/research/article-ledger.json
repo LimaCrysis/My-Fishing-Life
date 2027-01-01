@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "東京湾奥釣り場探検等の記事確認台帳。過去全履歴は未移行",
   "legacy_history_imported": false,
-  "unique_confirmed_articles_in_this_ledger": 259,
+  "unique_confirmed_articles_in_this_ledger": 270,
   "site_total_articles": null,
   "site_coverage_percent": null,
   "articles": [
@@ -2324,6 +2324,94 @@
       "source_type": "official",
       "place_id": "katsuura-matsube-port",
       "checked_on": "2026-12-30",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/katsuura.html",
+      "title": "県 勝浦漁港",
+      "source_type": "official",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.katsuura-gyokyou.jp/",
+      "title": "勝浦漁協 釣り規制",
+      "source_type": "official",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.city.katsuura.lg.jp/map/4465.html",
+      "title": "墨名市営駐車場",
+      "source_type": "official",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.city.katsuura.lg.jp/page/6560.html",
+      "title": "市営駐車場料金",
+      "source_type": "official",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://maruchiba.jp/spot/detail_10697.html",
+      "title": "勝浦中央海岸",
+      "source_type": "official_tourism",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.turi-portal.com/teibo/1280",
+      "title": "勝浦漁港 釣りポータル",
+      "source_type": "private",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://tsuribaannai.com/katsuurafishingport/",
+      "title": "勝浦漁港 規制図解",
+      "source_type": "private",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://tsuriba.info/spot/298",
+      "title": "勝浦港 魚種・設備",
+      "source_type": "private",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hH_xvlGS8T4",
+      "title": "勝浦漁港 サビキ動画",
+      "source_type": "private_video",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://times-info.net/P12-chiba/C218/park-detail-BUK0074823/",
+      "title": "タイムズ墨名駐車場",
+      "source_type": "operator",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
+      "status": "search_extract_reviewed"
+    },
+    {
+      "url": "https://chiba.turihiroba.com/turiba/tibakatuurakou.html",
+      "title": "釣り広場 勝浦漁港",
+      "source_type": "private",
+      "place_id": "katsuura-fishing-port",
+      "checked_on": "2027-01-01",
       "status": "search_extract_reviewed"
     }
   ]
