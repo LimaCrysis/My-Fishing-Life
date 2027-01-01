@@ -4335,6 +4335,152 @@
         }
       ],
       "integrated_into_mfl": false
+    },
+    {
+      "id": "katsuura-central-beach",
+      "name": "勝浦中央海岸",
+      "region": "千葉県勝浦市",
+      "status": "hold",
+      "review_state": "high_priority",
+      "verified_on": "2027-01-01",
+      "findings": {
+        "fishing_permission": null,
+        "parking": {
+          "name": "墨名市営駐車場",
+          "capacity": 148,
+          "hours": "24時間",
+          "fee": "60分無料、90分まで300円、以後30分100円、24時間上限通常600円・繁忙期1000円"
+        },
+        "toilets": "県公式観光で公衆トイレあり",
+        "footing": "砂浜",
+        "fence": null,
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "fish_species": null,
+        "haze_suitability": null,
+        "field_video": null,
+        "construction_restrictions": null,
+        "restriction_note": "2024年から海水浴場非開設。釣り許可とは別。漁港境界未確認"
+      },
+      "sources": [
+        {
+          "url": "https://www.city.katsuura.lg.jp/map/4465.html",
+          "name": "墨名市営駐車場",
+          "type": "official"
+        },
+        {
+          "url": "https://www.city.katsuura.lg.jp/page/6560.html",
+          "name": "市営駐車場料金",
+          "type": "official"
+        },
+        {
+          "url": "https://maruchiba.jp/spot/detail_10697.html",
+          "name": "勝浦中央海岸",
+          "type": "official_tourism"
+        },
+        {
+          "url": "https://times-info.net/P12-chiba/C218/park-detail-BUK0074823/",
+          "name": "タイムズ墨名駐車場",
+          "type": "operator"
+        }
+      ],
+      "integrated_into_mfl": false
+    },
+    {
+      "id": "katsuura-fishing-port",
+      "name": "勝浦漁港",
+      "region": "千葉県勝浦市",
+      "status": "hold",
+      "review_state": "restricted",
+      "verified_on": "2027-01-01",
+      "findings": {
+        "manager": "千葉県・第3種",
+        "fishing_permission": null,
+        "parking": {
+          "name": "墨名市営駐車場",
+          "capacity": 148,
+          "hours": "24時間",
+          "fee": "60分無料、90分まで300円、以後30分100円、24時間上限通常600円・繁忙期1000円"
+        },
+        "toilets": "民間報告あり",
+        "footing": "岸壁・堤防・テトラ",
+        "fence": "立入規制柵の民間報告",
+        "night_fishing_permission": null,
+        "casting_permission": null,
+        "haze_suitability": "民間魚種情報のみ",
+        "fish_species": [
+          "アジ",
+          "イワシ",
+          "サバ",
+          "シロギス",
+          "ハゼ類",
+          "クロダイ",
+          "アオリイカ"
+        ],
+        "fish_species_source": "private",
+        "field_video": "https://www.youtube.com/watch?v=hH_xvlGS8T4",
+        "video_verified": false,
+        "construction_restrictions": null,
+        "restriction_note": "漁協公式トップに4時〜16時釣り禁止の表示。民間資料は市場前等立入禁止、漁船着岸時禁止、限定護岸を報告。原図未検証。テトラ案内対象外。"
+      },
+      "sources": [
+        {
+          "url": "https://www.pref.chiba.lg.jp/gyokou/kakugyokou/katsuura.html",
+          "name": "県 勝浦漁港",
+          "type": "official"
+        },
+        {
+          "url": "https://www.katsuura-gyokyou.jp/",
+          "name": "勝浦漁協 釣り規制",
+          "type": "official"
+        },
+        {
+          "url": "https://www.city.katsuura.lg.jp/map/4465.html",
+          "name": "墨名市営駐車場",
+          "type": "official"
+        },
+        {
+          "url": "https://www.city.katsuura.lg.jp/page/6560.html",
+          "name": "市営駐車場料金",
+          "type": "official"
+        },
+        {
+          "url": "https://maruchiba.jp/spot/detail_10697.html",
+          "name": "勝浦中央海岸",
+          "type": "official_tourism"
+        },
+        {
+          "url": "https://www.turi-portal.com/teibo/1280",
+          "name": "勝浦漁港 釣りポータル",
+          "type": "private"
+        },
+        {
+          "url": "https://tsuribaannai.com/katsuurafishingport/",
+          "name": "勝浦漁港 規制図解",
+          "type": "private"
+        },
+        {
+          "url": "https://tsuriba.info/spot/298",
+          "name": "勝浦港 魚種・設備",
+          "type": "private"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hH_xvlGS8T4",
+          "name": "勝浦漁港 サビキ動画",
+          "type": "private_video"
+        },
+        {
+          "url": "https://times-info.net/P12-chiba/C218/park-detail-BUK0074823/",
+          "name": "タイムズ墨名駐車場",
+          "type": "operator"
+        },
+        {
+          "url": "https://chiba.turihiroba.com/turiba/tibakatuurakou.html",
+          "name": "釣り広場 勝浦漁港",
+          "type": "private"
+        }
+      ],
+      "integrated_into_mfl": false
     }
   ]
 }
